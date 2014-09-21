@@ -142,7 +142,7 @@ define(["grid"],function(grid){
 |renderPagination|方法 |渲染表格分页栏|
 |getSelectedRow|方法 |数组，当前选中数据，不带数据对应的页数和行数|
 
-###paeInfo对象
+###pageInfo对象
 >表格内容和分页栏根据该对象内容进行渲染  
 >当Grid的数据从后端获取时，**后端返回该类型的json对象即可**
 
