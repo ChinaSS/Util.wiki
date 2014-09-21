@@ -132,7 +132,7 @@ define(["grid"],function(grid){
 |  属性名称  |  类型  |               说明                  |
 | :-----:| :---: |:-----------------------------------:|
 |config   | 属性 |表格的config对象|
-|pageInfo | 属性 |详见`paeInfo对象`,真分页时，后端返回数据类型结构为此结构即可|
+|pageInfo | 属性 |详见`paeInfo对象`|
 |selected | 属性 |当前选中数据，带数据对应的页数和行数|
 |render   | 方法 |渲染表格|
 |renderTitle|方法 |渲染表格标题|
@@ -140,10 +140,11 @@ define(["grid"],function(grid){
 |renderGridHead|方法 |渲染表头|
 |renderGridContent|方法 |渲染表格数据内容|
 |renderPagination|方法 |渲染表格分页栏|
+|getSelectedRow|方法 |数组，当前选中数据，不带数据对应的页数和行数|
 
 ###paeInfo对象
 >表格内容和分页栏根据该对象内容进行渲染  
->当Grid的数据从后端获取是，后端返回该类型的json对象即可
+>当Grid的数据从后端获取时，**后端返回该类型的json对象即可**
 
 |  属性名称  |  是否必选  |             说明             |
 | :-----:| :---: |:-----------------------------------:|
