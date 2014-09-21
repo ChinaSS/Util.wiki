@@ -7,7 +7,7 @@ Grid为数据列表组件，遵循AMD标准，基于boostrap、jquery，使用�
 3.列排序支持后端排序  
 
 ##样例效果
-![GridDemo](images/GridDemo.JPG)  
+![GridDemo](images/GridDemo.jpg)  
 
 在线Demo地址：http://chinass.github.io/Util/#tableDemo
 
