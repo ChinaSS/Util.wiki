@@ -1,4 +1,3 @@
-
 #Grid
 Grid为数据列表组件，遵循AMD标准，基于boostrap、jquery，使用到的图标来源于[Font-Awesome](http://fontawesome.io/icons/)  
 **主要功能点如下：**  
@@ -132,7 +131,7 @@ define(["grid"],function(grid){
 |  属性名称  |  类型  |               说明                  |
 | :-----:| :---: |:-----------------------------------:|
 |config   | 属性 |表格的config对象|
-|pageInfo | 属性 |详见`paeInfo对象`|
+|pageInfo | 属性 |详见`pageInfo对象`|
 |selected | 属性 |当前选中数据，带数据对应的页数和行数|
 |render   | 方法 |渲染表格|
 |renderTitle|方法 |渲染表格标题|
