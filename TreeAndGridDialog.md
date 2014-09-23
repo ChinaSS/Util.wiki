@@ -2,7 +2,7 @@ TreeAndGridDialog
 ==========
 TreeAndGridDialog
 ##样例效果
-[在线Demo地址](http://chinass.github.io/Util/#TreeDialogDemo)
+[在线Demo地址](http://chinass.github.io/Util/#TreeAndGridDialogDemo)
 ##样例代码
 **TreeAndGridDialogDemo.js**
 ```javascript

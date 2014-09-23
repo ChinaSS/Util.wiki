@@ -2,7 +2,7 @@ GridDialog
 ==========
 GridDialog功能简介
 ##样例效果
-[在线Demo地址](http://chinass.github.io/Util/#TreeDialogDemo)
+[在线Demo地址](http://chinass.github.io/Util/#GridDialogDemo)
 ##样例代码
 **GridDialogDemo.js**
 ```javascript
@@ -68,6 +68,6 @@ util.gridDialog(config);
 ###config参数
 |名称|类型|默认值|描述|
 |:--|:--|:--|:--|
-|title|string|null|用于标示特定tree,以缓存不同数据|
+|title|string|null|GridDialog title|
 |setting|object|null|详见[Grid参数对象](./Grid.md)|
 |callback|function|null|数据回调处理函数,接受一个data参数|

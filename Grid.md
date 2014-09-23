@@ -8,7 +8,7 @@ Grid为数据列表组件，遵循AMD标准，基于boostrap、jquery，使用�
 ##样例效果
 ![GridDemo](images/GridDemo.jpg)  
 
-[在线Demo地址](http://chinass.github.io/Util/#tableDemo)
+[在线Demo地址](http://chinass.github.io/Util/#gridDemo)
 
 
 ## 样例代码
