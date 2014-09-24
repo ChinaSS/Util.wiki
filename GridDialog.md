@@ -69,5 +69,5 @@ util.gridDialog(config);
 |名称|类型|默认值|描述|
 |:--|:--|:--|:--|
 |title|string|null|GridDialog title|
-|setting|object|null|详见[Grid参数对象](./Grid.md)|
+|setting|object|null|详见[Grid参数对象](Grid)|
 |callback|function|null|数据回调处理函数,接受一个data参数|
