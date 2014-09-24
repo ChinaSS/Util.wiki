@@ -84,7 +84,7 @@ util.treeAndGridDialog(config);
 |名称|类型|默认值|描述|
 |:--|:--|:--|:--|
 |title|string|null|用于标示特定tree,以缓存不同数据|
-|grid|object|null|详见[Grid参数对象](./Grid.md)|
+|grid|object|null|详见[Grid参数对象](Grid.md)|
 |tree|object|null|用于转换成ztree参数对象,详见下文tree参数|
 |callback|function|null|数据回调处理函数,接受一个data参数|
 ###tree参数
