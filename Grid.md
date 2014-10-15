@@ -1,5 +1,5 @@
 #Grid
-Grid为数据列表组件，遵循AMD标准，基于boostrap、jquery，使用到的图标来源于[Font-Awesome](http://fontawesome.io/icons/)  
+Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`  
 **主要功能点如下：**  
 1.支持真分页数据展现  
 2.操作栏可定制  
