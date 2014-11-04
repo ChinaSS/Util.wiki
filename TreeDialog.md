@@ -22,6 +22,11 @@ define(["Util","jquery"],function(util,$){
                     text.push("我是 "+data[i].name+"\n");
                 }
                 console.log(text.join(""));
+            },
+            setting : {
+                view : {
+                    showIcon : true 
+                }
             }
         });
     });
