@@ -17,11 +17,36 @@
 ###Config对象
 |属性名称|是否必选|说明|
 |--------:|--------:|--------:|
-|id| 必选 |页面输入框ID|
-|type| 必选 |是否缓存，默认true|
-|title      | 必选 |dialog标题|
-|width      | 必选 |自定义宽度|
-|height     | 必选 |自定义高度|
-|dialogSize | 必选 |modal-lg或modal-sm|
-|body       | 必选 |dialog中间部分内容|
-|buttons    | 必选 |操作按钮数组，见`buttons`|
+|id|必选|页面输入框ID|
+|type|必选|单/多选,select/checkbox,默认为select|
+|data|必选|数据源,可以为url或者数据数组|
+|searchAble|可选|是否启用文本搜索功能|
+|callback|可选|当节点选择完毕时的回调函数|
+|key|可选|自定义键值,替换原有键值|
+
+###data数据结构
+```javascript
+        data = [
+            {
+                id : "10"
+                name:"国籍",
+                data:[
+                    {id:"101",name:"美国",checked:true},
+                    {id:"102",name:"英国"},
+                    {id:"103",name:"韩国",checked:true},
+                    {id:"104",name:"德国"},
+                    {
+                        id:"105",
+                        name:"中国",
+                        data:[
+                            {id:"105001",name:"北京市",checked:true},
+                            {id:"105002",name:"河北省"},
+                            {id:"105003",name:"河南省",checked:true},
+                            {id:"105004",name:"辽宁省"},
+                            {id:"105005",name:"上海市",checked:true},
+                        ]
+                    }
+                ]
+            }
+        ];
+```
