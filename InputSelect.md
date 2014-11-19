@@ -28,7 +28,7 @@
 ```javascript
 data = [
     {
-        id : "10"
+        id : "1",
         name:"国籍",
         data:[
             {id:"101",name:"美国",checked:true},
