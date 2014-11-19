@@ -6,34 +6,19 @@
 
 ###调用示例：
 ```javascript
-  require(["baseDialog"],function(baseDialog){
-     //为弹出框增加操作按钮
-     var buttons = [];
-     buttons.push(
-         {name:"确定",callback:function(){
-             //此处写扩展代码
-
-         }}
-     );
-     var dialog = baseDialog({
-                id:"TestDialog",
-                cache:false,                 //是否缓存，默认为true
-                title:"测试窗口",
-                width:"400px",
-                height:"100px",
-                dialogSize:"",               //modal-lg或modal-sm
-                body:"窗口中间内容",
-                buttons:buttons
-            });
-     //可以通过返回的dialog对象调用相关方法
-     dialog.setBody("修改内容");
- })
+  require(["Util/inputSelect"],function(input){
+       input({
+           id : "inputTest",
+           type : "select",
+           data : data
+       });
+  });
 ```
 ###Config对象
-|  属性名称  |  是否必选  |             说明             |
-| :--------:| :---: |:-----------------------------------:|
-|id         | 必选 |模态框id，同一页面不可重复|
-|cache      | 必选 |是否缓存，默认true|
+|属性名称|是否必选|说明|
+|--------:|--------:|--------:|
+|id| 必选 |页面输入框ID|
+|type| 必选 |是否缓存，默认true|
 |title      | 必选 |dialog标题|
 |width      | 必选 |自定义宽度|
 |height     | 必选 |自定义高度|
