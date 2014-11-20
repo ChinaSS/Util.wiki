@@ -31,5 +31,5 @@ util.typeahead(config);
 |btn       |string          |null   |button名称, 是否赋值判断是否启用button |
 |data      |object , string |null   |JSON对象或是数据URL地址           		|
 |lazyMatch |boolean         |true   |是否启用延迟匹配,优化查询性能      	|
-|dataFormat|function        |null   |用于自定义每列数据的格式化输出,接受一个数据参数|
-|callback  |function        |null   |回调处理函数,接受一个数据参数      	|
+|dataFormat|function        |null   |用于自定义每列数据的格式化输出,接受一个数据参数,返回html结构|
+|callback  |function        |null   |处理选中数据的回调函数,接受一个数据参数 |
