@@ -4,7 +4,7 @@
 ##API
 调用样例：
 ```javascript
-  require(["baseDialog"],function(baseDialog){
+  require(["Util/baseDialog"],function(baseDialog){
      //为弹出框增加操作按钮
      var buttons = [];
      buttons.push(
