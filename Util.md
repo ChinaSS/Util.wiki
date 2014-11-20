@@ -6,14 +6,14 @@
 
 ## alert方法
 ``` javascript
-  require(["Util"],function(util){
+  require(["Util/util"],function(util){
       util.alert("提示消息");
   });
 ```
 
 ## confirm方法
 ``` javascript
-  require(["Util"],function(util){
+  require(["Util/util"],function(util){
       util.confirm("确认提交?",function(){
         //点击确定调用
 
@@ -22,6 +22,18 @@
 
       });
   });
+```
+
+## contentDialog方法
+``` javascript
+require(["Util/util"],function(util){
+   util.contentDialog({
+        template : getStaticPath()+"app/views/contentDialog.html",
+        afterLoad : function(dialog){
+            console.log(dialog);
+        }
+   })
+});
 ```
 
 ## slidebar方法
@@ -39,7 +51,7 @@
 
 ####样例
 ``` javascript
-  require(["Util"],function(util){
+  require(["Util/util"],function(util){
       util.slidebar({
           id:"resourceEditPanel",
           width:"500px",
@@ -57,7 +69,7 @@
 
 ####占位替换样例
 ``` javascript
-  require(["Util"],function(util){
+  require(["Util/util"],function(util){
       var temp  = "<span><%=title%></span>"
       var model = {title:"hi"}
       //第一个参数可以为id或为字符串，第二个参数为模型
@@ -87,7 +99,7 @@
 
 ``` javascript
   //js代码
-  require(["Util"],function(util){
+  require(["Util/util"],function(util){
       //更新导航条
       var breadcrumb_items = [];
       //循环追加内容
