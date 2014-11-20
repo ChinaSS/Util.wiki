@@ -6,7 +6,7 @@ Typeahead功能简介
 ##样例代码
 **TypeaheadDemo.js**
 ```javascript
-define(["Util","jquery"],function(util,$){
+define(["Util/typeahead","jquery"],function(typeahead,$){
     util.typeahead({    
         id : "TypeaheadId",                                 //input ID
         data : getStaticPath()+"app/data/typeahead.json", //数据地址
@@ -20,9 +20,9 @@ define(["Util","jquery"],function(util,$){
 });
 ```
 ##API说明
-通过javascript函数调用TreeDialog:
+通过javascript函数调用Typeahead:
 ```javascript
-util.typeahead(config);
+typeahead(config);
 ```
 ###config参数
 |名称	   |类型			|默认值 |描述									|
