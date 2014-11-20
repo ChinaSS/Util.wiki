@@ -14,7 +14,7 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 ## 样例代码
 
 ``` javascript
-define(["grid"],function(grid){
+define(["Util/grid"],function(grid){
     var config = {
         id:"DemoOne",
         placeAt:"DemoGirdDivId",            //存放Grid的容器ID
