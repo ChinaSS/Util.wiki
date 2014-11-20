@@ -6,7 +6,7 @@ zTree功能简介
 ##样例代码
 **treeDemo.js**
 ```javascript
-define(["Util","jquery"],function(util,$){
+define(["Util/zTree","jquery"],function(zTree,$){
     var setting = {
         view: {
             selectedMulti:false,
@@ -42,7 +42,7 @@ define(["Util","jquery"],function(util,$){
         {id:23,pId:2,name:"子节点23",t:"我的父节点是2"},
         {id:3,pId:0,name:"父节点3",t:"我没有子节点",isParent:true},
     ];
-    util.zTree({
+    zTree({
         treeId:"TreeId",
         setting:setting,
         data:nodeObj,
@@ -51,9 +51,9 @@ define(["Util","jquery"],function(util,$){
 });
 ```
 ##API说明
-通过javascript函数调用TreeDialog:
+通过javascript函数调用zTree:
 ```javascript
-util.zTree(config);
+zTree(config);
 ```
 ###config参数
 |名称        |类型             |默认值 |描述                                   |
