@@ -6,13 +6,13 @@ TreeDialog
 ##样例代码
 **TreeDialogDemo.js**
 ```javascript
-define(["Util","jquery"],function(util,$){
+define(["Util/treeDialog","jquery"],function(treeDialog,$){
     var nodeObj;    /* treeDialog所需数据, JSON对象 or 数据url地址 */
 
     /* 获取数据 */
 
     $("#treeDialogId").on("click",function(){
-        util.treeDialog({    /* 初始化treeDialog */
+        treeDialog({    /* 初始化treeDialog */
             title : "TreeDialog",
             data : nodeObj,
             selectMulti : true,
@@ -35,7 +35,7 @@ define(["Util","jquery"],function(util,$){
 ##API说明
 通过javascript函数调用TreeDialog:
 ```javascript
-util.treeDialog(config);
+treeDialog(config);
 ```
 ###config参数
 |名称       |类型             |默认值 |描述                                   |
