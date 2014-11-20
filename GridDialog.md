@@ -6,7 +6,7 @@ GridDialog功能简介
 ##样例代码
 **GridDialogDemo.js**
 ```javascript
-define(["Util","jquery"],function(util,$){
+define(["Util/gridDialog","jquery"],function(gridDialog,$){
     var config = {
         id:"DemoOne",
         placeAt:"DemoGirdDivId",                    //存放Grid的容器ID
@@ -46,7 +46,7 @@ define(["Util","jquery"],function(util,$){
         //data:{type:"URL",value:""}
     };
     $("#gridDialogId").on("click",function(){
-        util.gridDialog({
+        gridDialog({
             title : "GridDialog",
             setting : config,
             callback : function(data){
@@ -61,9 +61,9 @@ define(["Util","jquery"],function(util,$){
 });
 ```
 ##API说明
-通过javascript函数调用TreeDialog:
+通过javascript函数调用gridDialog:
 ```javascript
-util.gridDialog(config);
+gridDialog(config);
 ```
 ###config参数
 |名称|类型|默认值|描述|
