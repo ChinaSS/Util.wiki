@@ -6,7 +6,7 @@ TreeAndGridDialog
 ##样例代码
 **TreeAndGridDialogDemo.js**
 ```javascript
-define(["Util","jquery"],function(util,$){
+define(["Util/treeAndGridDialog","jquery"],function(treeAndGridDialog,$){
     var grid = {
         id:"DemoOne",
         placeAt:"DemoGirdDivId",                    //存放Grid的容器ID
@@ -60,7 +60,7 @@ define(["Util","jquery"],function(util,$){
         data: nodeObj
     };
     $("#treeAndGridDialogId").on("click",function(){
-        util.treeAndGridDialog({
+        treeAndGridDialog({
             title : "TreeAndGridDialog",
             grid : grid,
             tree : tree,
@@ -78,7 +78,7 @@ define(["Util","jquery"],function(util,$){
 ##API说明
 通过javascript函数调用TreeAndGridDialog:
 ```javascript
-util.treeAndGridDialog(config);
+treeAndGridDialog(config);
 ```
 ###config参数
 |名称|类型|默认值|描述|
