@@ -26,6 +26,13 @@
 
 ## contentDialog方法
 ``` javascript
+/**
+ * config = {
+ *   setting : {},                   //dialogSetting
+ *   template : templateURL,         //dialogBodyTemplate
+ *   afterLoad : function(dialog){},   //afterDialogLoaded callback
+ * }
+ */
 require(["Util/util"],function(util){
    util.contentDialog({
         template : getStaticPath()+"app/views/contentDialog.html",
