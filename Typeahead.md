@@ -7,9 +7,13 @@ Typeahead功能简介
 **TypeaheadDemo.js**
 ```javascript
 define(["Util","jquery"],function(util,$){
-    util.typeahead({    /* 初始化typeahead */
-        id:"TypeaheadId",
-        callback:function(data){
+    util.typeahead({    
+        id : "TypeaheadId",                                 //input ID
+        data : getStaticPath()+"app/data/typeahead.json", //数据地址
+        dataFormat : function(data){                        //数据格式化输出
+            return data+" Formated";
+        },
+        callback : function(data){                          //回调函数
             alert(data);
         }
     });
@@ -27,4 +31,5 @@ util.typeahead(config);
 |btn       |string          |null   |button名称, 是否赋值判断是否启用button |
 |data      |object , string |null   |JSON对象或是数据URL地址           		|
 |lazyMatch |boolean         |true   |是否启用延迟匹配,优化查询性能      	|
+|dataFormat|function        |null   |用于自定义每列数据的格式化输出,接受一个数据参数|
 |callback  |function        |null   |回调处理函数,接受一个数据参数      	|
