@@ -23,3 +23,6 @@
 ##Typeahead
 匹配输入内容并提供自动补全信息的插件
 详情见[Typeahead API](Typeahead)文档
+##InputSelect
+匹配输入内容并提供自动补全信息的插件
+详情见[InputSelect API](InputSelect)文档
