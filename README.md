@@ -52,8 +52,10 @@ index.jsp
 前端开发基本都是在'static/app/'目录下进行, 以system/下的resource子模块为例:
 
 ###模块结构/文件结构
+每个模块都有一个 Ctrl 文件和一个 Support 文件, 其功能如下:
+* 模型定义和方法调用在 Ctrl 文件中
+* 数据处理和方法实现在 Support 文件中
 ```
-static/
     app/
         system/
             resource/
@@ -61,16 +63,11 @@ static/
                     resourece.html
                     resoureceEdit.html
                 resoureceCtrl.js
-                resoureceService.js
-            ......
-            ......
-        caiji/
-        common/
+                resoureceSupport.js
+        appPath.js
+        routerMap.js
+        directive.js
         ......
-    core/
-    modules/
-    homeApp.js
-    main.js
 ```
 ###路径配置
 `appPath.js`中配置应用模块根路径, 路径最后的`.js`可以省略
