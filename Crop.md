@@ -4,7 +4,7 @@ Crop为图片裁剪组件，遵循AMD标准，依赖`jQuery`、`WebUploader`、`
 **主要功能点如下：**  
 1.裁剪图片  
 2.预览裁剪后图片  
-3.上传裁剪后图片   
+3.上传裁剪后图片
 >注：默认采用前端裁剪，将裁剪好的图片直接上传至后台；
 如果浏览器不支持裁剪，将裁剪参数和原图片文件上传至后台，由后台来完成裁剪工作
 
@@ -47,7 +47,7 @@ require(["Crop"], function(Crop){
     }
 })
 ```
-servlet核心代码，详情参看[FileServlet.java](source/FileServlet.java)  
+servlet核心代码，详情参看[FileServlet.java](/source/FileServlet.java/) 
 ```java
 public void doPost(HttpServletRequest request, HttpServletResponse response)
 			throws ServletException, IOException {
@@ -55,7 +55,7 @@ public void doPost(HttpServletRequest request, HttpServletResponse response)
 		request.setCharacterEncoding("utf-8");
 		//获取文件信息、初始化paramMap
 		FileItem fileItem = getFileInfo(request);
-		//是否需要手动裁剪		
+		//是否需要手动裁剪
 		boolean needHand = Boolean.parseBoolean(paramMap.get("needHand"));
 		if (needHand) { //手动裁剪
 			System.out.println("------------- 手动裁剪 -----------------");
@@ -63,7 +63,7 @@ public void doPost(HttpServletRequest request, HttpServletResponse response)
 			int y = Float.valueOf(paramMap.get("y")).intValue();
 			int width = Float.valueOf(paramMap.get("width")).intValue();
 			int height = Float.valueOf(paramMap.get("height")).intValue();
-			
+
 			CropInfo cropInfo = new CropInfo(x, y, width, height);
 			String filePath = "d:\\" + fileItem.getName();
 			cut(fileItem.getInputStream(), cropInfo, filePath);
@@ -93,4 +93,3 @@ public void doPost(HttpServletRequest request, HttpServletResponse response)
 |  名称  |               说明                  |参数
 | :-----:|:-----------------------------------:| :---: |
 |submit |提交   |无
-
