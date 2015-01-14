@@ -26,3 +26,6 @@
 ##InputSelect
 输入框扩展插件,在input输入框上提供数据选择,文本搜索等功能
 详情见[InputSelect API](InputSelect)文档
+##Crop
+图片裁剪组件
+详情见[Crop API](Crop)文档
