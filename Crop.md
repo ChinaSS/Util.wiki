@@ -47,7 +47,7 @@ require(["Crop"], function(Crop){
     }
 })
 ```
-servlet核心代码，详情参看[FileServlet.java](/source/FileServlet.java/) 
+servlet核心代码，详情参看[FileServlet.java](source/FileServlet.java)
 ```java
 public void doPost(HttpServletRequest request, HttpServletResponse response)
 			throws ServletException, IOException {
