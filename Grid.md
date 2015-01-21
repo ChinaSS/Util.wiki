@@ -1,10 +1,10 @@
 #Grid
 Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`grid.css`  
 **主要功能点如下：**  
-1.自定义Title,工具栏
-2.异步加载数据,动态刷新
-3.支持前端排序/后端排序
-4.支持数据分页显示
+1. 自定义Title,工具栏
+2. 异步加载数据,动态刷新
+3. 支持前端排序/后端排序
+4. 支持数据分页显示
 
 ##样例效果
 [在线Demo地址](http://chinass.github.io/Util/#gridDemo)
