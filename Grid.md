@@ -15,9 +15,9 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 ``` javascript
 define(["FilePath"],function(grid){
     var config = {
-        id:"DemoOne",
-        placeAt:"DemoGirdDivId",            //存放Grid的容器ID
-        pageSize:10,                         //一页多少条数据
+        id:"DemoOne",                        //用于缓存的ID,=placeAt
+        placeAt:"DemoGirdDivId",             //存放Grid的容器ID
+        pageSize:10,                         //每页数据条数
         title:'人员信息列表',                 //表格Title
         hidden:false,                       //表格是否可隐藏，只显示标题
         index:"checkbox",                   //首列为单选[radio]还是多选[checkbox],默认checkbox
