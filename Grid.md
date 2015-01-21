@@ -55,11 +55,9 @@ define(["FilePath"],function(Grid){
 });
 ```
 #API说明
-> `Grid(config)` 初始化表格,返回Grid对象
-
-> `Grid.getGrid(id)` 获取Grid对象
-
-> `Grid.dropCache()` 清空Grid对象缓存
+> `Grid(config)` 初始化表格,返回Grid对象  
+> `Grid.getGrid(id)` 获取Grid对象  
+> `Grid.dropCache()` 清空Grid对象缓存  
 
 ##Config对象
 |  属性  |是否可选|               说明                  |
