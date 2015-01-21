@@ -8,7 +8,7 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 3. 支持前端排序/后端排序
 4. 支持数据分页显示
 
-##样例效果
+##组件展示
 [在线Demo地址](http://chinass.github.io/Util/#gridDemo)
 
 ## 样例代码
