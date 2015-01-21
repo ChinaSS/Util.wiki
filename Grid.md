@@ -32,8 +32,8 @@ define(["FilePath"],function(grid){
         key:{},                             //前后台字段名转换
         layout:[                            //表格字段数组
             {
-                name:"",
-                field:"",
+                name:"Name",
+                field:"Field",
                 width:"10%",
                 align:"center",
                 format:function(obj){//obj为当前行数据对象}
