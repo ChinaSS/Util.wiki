@@ -13,7 +13,7 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 
 ## 样例代码
 ``` javascript
-define(["FilePath"],function(grid){
+define(["FilePath"],function(Grid){
     var config = {
         id:"DemoOne",                        //用于缓存的ID,=placeAt
         placeAt:"DemoGirdDivId",             //存放Grid的容器ID
@@ -51,12 +51,13 @@ define(["FilePath"],function(grid){
         ]
         //使用远程url作为数据源时,格式为 data:{type:"URL",value:"url"}
     };
-    grid(config);
+    Grid(config);
 });
 ```
 # API说明
->通过`grid.init(config)`即可初始化表格  
->通过`grid.getGrid(id)`即可得到表格对象
+>`Grid(config)` 初始化表格,返回Grid对象
+>`Grid.getGrid(id)` 获取Grid对象
+>`Grid.dropCache()` 清空Grid对象缓存
 
 ##Config对象
 |  属性  |是否可选|               说明                  |
