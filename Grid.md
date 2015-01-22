@@ -57,7 +57,7 @@ define(["FilePath"],function(Grid){
 #API说明
 
 ##Function方法
-> `Grid(config)` 初始化表格,返回Grid对象
+> `Grid(config)` 初始化表格,返回Grid对象  
 > `Grid.getGrid(id)` 获取Grid对象  
 > `Grid.dropCache()` 清空Grid对象缓存  
 > `GridObj.getSelectedRow()` 获取当前Grid对象所有选中数据的数组  
