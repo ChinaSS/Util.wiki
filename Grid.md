@@ -68,6 +68,9 @@ define(["FilePath"],function(Grid){
 |title   | 可选 |表格标题 |  
 |hidden  | 可选 |是否赋值决定是否在title栏启用收起/展开表格内容功能图标,true收起,false展开|
 |index   | 可选 |每列input选择框类型,radio/checkbox|
+|pagination|可选|是否启用数据分页|
+|cache|可选|是否启用缓存|
+|realSort|可选|是否启用真排序|
 |layout  | 必选 | 详见layout对象 |
 |toolbar | 可选 | 详见toolbar对象 |
 |data    | 必选 | 详见data对象    |
