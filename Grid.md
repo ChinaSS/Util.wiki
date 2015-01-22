@@ -55,9 +55,12 @@ define(["FilePath"],function(Grid){
 });
 ```
 #API说明
-> `Grid(config)` 初始化表格,返回Grid对象  
+
+##Function方法
+> `Grid(config)` 初始化表格,返回Grid对象
 > `Grid.getGrid(id)` 获取Grid对象  
 > `Grid.dropCache()` 清空Grid对象缓存  
+> `GridObj.getSelectedRow()` 获取当前Grid对象所有选中数据的数组  
 
 ##Config对象
 |  属性  |是否可选|               说明                  |
@@ -78,56 +81,27 @@ define(["FilePath"],function(Grid){
 |toolbar | 可选 | 详见toolbar对象 |
 |data    | 必选 | 详见data对象    |
 
-###layout对象
+###layout数组
 >表格列对象数组  
 
 |  属性  |是否可选|               说明                  |
 | :-----:| :---: |:-----------------------------------:|
-|name   | 必选 |列标题名称   |
+|name   | 必选 |列标题名称|
 |field  | 可选 |列字段名,与后端匹配,设置时该列可排序|
 |width  | 可选 |列宽度,像素/百分比|
 |format | 可选 |列值格式化函数,接受每一行的数据对象|
 |click  | 可选 |列点击事件处理函数|
 
-###toolbar对象
->toolbar对象为数组对象，控制表格操作栏，数组中的每个元素为`每个操作对象`
+###toolbar数组
+>操作栏按钮对象的数组，
 
 |  属性  |是否可选|               说明                  |
 | :-----:| :---: |:-----------------------------------:|
 |name     | 必选 |操作名称|
-|class    | 必选 |操作名称前面的图标，从[这里](http://fontawesome.io/icons/)选择|
-|callback | 必选 |回调函数，控制点击相关操作的后续处理事件，通过event.data得到grid对象|
+|class    | 必选 |Icon图标，从[这里](http://fontawesome.io/icons/)选择|
+|callback | 必选 |点击事件处理函数，通过event.data得到grid对象|
 
-###data对象
->toolbar对象为数组对象，控制表格有哪些行，数组中的每个元素为`数据行对象`  
->对象的属性为layout定义的field对象的值即可，以此把列和列所对应的值对应上  
->例如:`{Name:"张三1",Sex:"男",Phone:"123456",Email:"zhangsan@gmail.com",Address:"CQ"}`  
-
->当data对象设置为URL从后端获取数据时，例如:`data:{type:"URL",value:""}`  
->后端返回的数据像如上格式即可
-
-
-##grid对象
-|  属性名称  |  类型  |               说明                  |
-| :-----:| :---: |:-----------------------------------:|
-|config   | 属性 |表格的config对象|
-|pageInfo | 属性 |详见`pageInfo对象`|
-|selected | 属性 |当前选中数据，带数据对应的页数和行数|
-|render   | 方法 |渲染表格|
-|renderTitle|方法 |渲染表格标题|
-|renderToolbar|方法 |渲染表格操作栏|
-|renderGridHead|方法 |渲染表头|
-|renderGridContent|方法 |渲染表格数据内容|
-|renderPagination|方法 |渲染表格分页栏|
-|getSelectedRow|方法 |数组，当前选中数据，不带数据对应的页数和行数|
-
-###pageInfo对象
->表格内容和分页栏根据该对象内容进行渲染  
->当Grid的数据从后端获取时，**后端返回该类型的json对象即可**
-
-|  属性名称  |  是否必选  |             说明             |
-| :-----:| :---: |:-----------------------------------:|
-|curPage        | 必选 |当前第几页|
-|curPageData    | 必选 |当前页数据，data对象|
-|allDataCount   | 必选 |数据总条数|
-|pageCount      | 必选 |数据总页数|
+###data数组
+> data为直接数据源时, data数组中对象的属性字段与layout数组对象中的field属性一一对应  
+> 例如:`{Name:"张三1",Sex:"男",Phone:"123456",Email:"zhangsan@gmail.com",Address:"CQ"}`  
+> data为远程数据源地址时，其格式为:`data:{type:"URL",value:"url"}`  
