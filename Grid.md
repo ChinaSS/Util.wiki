@@ -71,7 +71,7 @@ define(["FilePath"],function(Grid){
 |pagination|可选|是否启用数据分页|
 |cache|可选|是否启用缓存|
 |realSort|可选|是否启用真排序|
-|sortParam|可选|排序参数对象,详见sortParam对象|
+|sortParam|可选|排序参数对象,暂不支持初始化设置,详见sortParam对象|
 |formData|可选|数据请求的额外参数,详见formData对象|
 |key|可选|前后台字段名转换,详见key对象|
 |layout  | 必选 | 详见layout对象 |
