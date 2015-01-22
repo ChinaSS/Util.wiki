@@ -81,7 +81,7 @@ define(["FilePath"],function(Grid){
 |toolbar | 可选 | 详见toolbar对象 |
 |data    | 必选 | 详见data对象    |
 
-###layout数组
+###layout对象数组
 >表格列对象数组  
 
 |  属性  |是否可选|               说明                  |
@@ -92,7 +92,7 @@ define(["FilePath"],function(Grid){
 |format | 可选 |列值格式化函数,接受每一行的数据对象|
 |click  | 可选 |列点击事件处理函数|
 
-###toolbar数组
+###toolbar对象数组
 >操作栏按钮对象的数组，
 
 |  属性  |是否可选|               说明                  |
@@ -101,7 +101,7 @@ define(["FilePath"],function(Grid){
 |class    | 必选 |Icon图标，从[这里](http://fontawesome.io/icons/)选择|
 |callback | 必选 |点击事件处理函数，通过event.data得到grid对象|
 
-###data数组
-> data为直接数据源时, data数组中对象的属性字段与layout数组对象中的field属性一一对应  
+###data对象数组
+> data为直接数据源时,其对象的属性与layout数组对象中的field属性一一对应  
 > 例如:`{Name:"张三1",Sex:"男",Phone:"123456",Email:"zhangsan@gmail.com",Address:"CQ"}`  
 > data为远程数据源地址时，其格式为:`data:{type:"URL",value:"url"}`  
