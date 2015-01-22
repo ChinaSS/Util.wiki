@@ -62,12 +62,12 @@ define(["FilePath"],function(Grid){
 ##Config对象
 |  属性  |是否可选|               说明                  |
 | :-----:| :---: |:-----------------------------------:|
-| id     | 必选 |表格id,初始化后可以通过该id在任意时刻再次得到Grid对象|
+| id     | 覆盖 |缓存所用id,可再次得到Grid对象,暂由 placeAt 覆盖赋值|
 |placeAt | 必选 |表格存放的容器id|
-|pageSize| 可选 |每页显示数据条数，默认10条 |
+|pageSize| 可选 |每页数据条数，默认10条 |
 |title   | 可选 |表格标题 |  
-|hidden  | 可选 |不设置则不显示显示隐藏操作图标，为true时默认隐藏，false默认展开  |
-|index   | 可选 |首列操作类型,radio/checkbox|
+|hidden  | 可选 |是否赋值决定是否在title栏启用收起/展开表格内容功能图标，为true时默认收起，false默认展开(个人认为参数设置有问题)|
+|index   | 可选 |每列input选择框类型,radio/checkbox|
 |layout  | 必选 | 详见layout对象 |
 |toolbar | 可选 | 详见toolbar对象 |
 |data    | 必选 | 详见data对象    |
