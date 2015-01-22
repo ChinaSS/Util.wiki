@@ -103,12 +103,5 @@ define(["FilePath"],function(Grid){
 
 ###data对象数组
 > data为直接数据源时,其对象的属性与layout数组对象中的field属性一一对应,例如:  
-> `{
-     Name:"张三1",
-     Sex:"男",
-     Phone:"123456",
-     Email:"zhangsan@gmail.com",
-     Address:"CQ"
-    }
-  `  
+> `{ Name:"张三1", Sex:"男", Phone:"123456" }`  
 > data为远程数据源地址时，其格式为:`data:{type:"URL",value:"url"}`  
