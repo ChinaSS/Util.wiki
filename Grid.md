@@ -102,6 +102,5 @@ define(["FilePath"],function(Grid){
 |callback | 必选 |点击事件处理函数，通过event.data得到grid对象|
 
 ###data对象数组
-> data为直接数据源时,其对象的属性与layout数组对象中的field属性一一对应,例如:  
-> `{ Name:"张三1", Sex:"男", Phone:"123456" }`  
+> data为直接数据源时,其对象的属性与layout数组对象中的field属性一一对应 
 > data为远程数据源地址时，其格式为:`data:{type:"URL",value:"url"}`  
