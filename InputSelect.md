@@ -27,7 +27,7 @@
 |data|必选|数据源,可以为url或者数据数组|
 |searchAble|可选|是否启用文本搜索功能|
 |key|可选|自定义键值,替换原有键值|
-|initData|可选|用于初始化的id数组|onSelect : function(obj){}, //
+|initData|可选|用于初始化的id数组|
 |callback|必选|当节点选择完毕时的回调函数,传入参数为当前选中数据的id数组&obj数组|
 |onSelect|可选|当节点选择完毕时的回调函数,传入参数为当前选中数据对象|
 
