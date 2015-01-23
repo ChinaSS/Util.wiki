@@ -9,9 +9,15 @@
   require(["Util/inputSelect"],function(input){
        input({
            id : "inputTest",
-           type : "select",
-           data : data,
-           initData : []
+           type : "checkbox",
+           data : [
+               {"id":"105001","name":"北京市","checked":true},
+               {"id":"105002","name":"河北省"},
+               {"id":"105003","name":"河南省","checked":true}
+           ],
+           searchAble : true,
+           initData : [],
+           callback : function(idArray,objArray){ console.log(idArray);console.log(objArray); }
        });
   });
 ```
@@ -28,7 +34,7 @@
 |searchAble|可选|是否启用文本搜索功能|
 |key|可选|自定义键值,替换原有键值|
 |initData|可选|用于初始化的id数组|
-|callback|必选|当节点选择完毕时的回调函数,传入参数为当前选中数据的id数组&obj数组|
+|callback|可选|当节点选择完毕时的回调函数,传入参数为当前选中数据的id数组&obj数组|
 |onSelect|可选|当节点选择完毕时的回调函数,传入参数为当前选中数据对象|
 
 ###data数据结构
