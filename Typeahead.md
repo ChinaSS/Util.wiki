@@ -32,6 +32,6 @@ typeahead(config);
 |data|object,string|null|JSON对象或是数据URL地址|
 |lazyMatch|boolean|true|是否启用延迟匹配,优化查询性能|
 |filter|boolean|false|是否启用前端匹配筛选|
-|key|obj|{}|数据对象字段转换,替换原有字段|
+|key|obj|{id:"id",data:"data"}|数据对象字段转换,替换原有字段|
 |dataFormat|function|null|用于自定义每列数据的格式化输出,接受一个数据参数,返回html结构|
 |callback|function|null|处理选中数据的回调函数,接受一个数据参数|
