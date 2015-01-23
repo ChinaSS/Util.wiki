@@ -29,7 +29,7 @@
 ```
 ###Function调用
 > inputObj.refreshPanel(data), 动态刷新inputPanel面板数据, 接收数据对象数组作为参数
-> inputObj.dataInit(initData), 动态初始化input选中数据, 接收id数组作为参数
+> inputObj.dataInit(initData), 动态初始化inputSelect选中数据, 接收id数组作为参数
 
 ###Config对象
 |属性名称|是否必选|说明|
