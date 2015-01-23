@@ -33,5 +33,5 @@ typeahead(config);
 |lazyMatch|boolean|true|是否启用延迟匹配,优化查询性能|
 |filter|boolean|false|是否启用前端匹配筛选|
 |key|obj|{id:"id",data:"data"}|数据对象字段转换,替换原有字段|
-|dataFormat|function|null|用于自定义每列数据的格式化输出,接受一个数据参数,返回html结构|
+|dataFormat|obj|null|自定义每列的数据显示格式的对象数组,每个对象定义一列数据|
 |callback|function|null|处理选中数据的回调函数,接受一个数据参数|
