@@ -17,7 +17,10 @@
            ],
            searchAble : true,
            initData : [],
-           callback : function(idArray,objArray){ console.log(idArray);console.log(objArray); }
+           callback : function(idArray,objArray){ 
+               console.log(idArray);
+               console.log(objArray); 
+           }
        });
   });
 ```
