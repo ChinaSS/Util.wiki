@@ -8,11 +8,16 @@ Typeahead功能简介
 ```javascript
 define(["Util/typeahead","jquery"],function(typeahead,$){
     util.typeahead({    
-        id : "TypeaheadId",                                 //input ID
+        id : "TypeaheadId",                                 //inputID
         data : getStaticPath()+"app/data/typeahead.json", //数据地址
-        dataFormat : function(data){                        //数据格式化输出
-            return data+" Formated";
+        key:{
+            id : "id",
+            data : "data"
         },
+        dataFormat : [ 
+            {key:"id",field:"ID"},
+            {key:"data",field:"DATA"}
+        ],
         callback : function(data){                          //回调函数
             alert(data);
         }
