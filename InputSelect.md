@@ -17,6 +17,9 @@
            ],
            searchAble : true,
            initData : [],
+           onSelect : function(dataObj){
+               console.log(dataObj);
+           }
            callback : function(idArray,objArray){ 
                console.log(idArray);
                console.log(objArray); 
