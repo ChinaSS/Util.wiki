@@ -16,7 +16,7 @@
     );
     var dialog = Dialog({
         id:"BaseDialog",
-        cache:false,                 //是否缓存，默认为true
+        cache:false,                 //是否缓存，默认为false
         title:"BaseDialog",
         width:"400px",
         height:"100px",
@@ -33,7 +33,7 @@
 |  属性名称  |  是否必选  |             说明             |
 | :--------:| :---: |:-----------------------------------:|
 |id         | 必选 |模态框id，同一页面不可重复|
-|cache      | 可选 |是否缓存，默认true|
+|cache      | 可选 |是否缓存，默认false|
 |title      | 必选 |dialog标题|
 |width      | 可选 |自定义宽度|
 |height     | 可选 |自定义高度|
@@ -42,6 +42,7 @@
 |dialogSize | 可选 |`modal-lg`或`modal-sm`|
 |body       | 可选 |dialog中间部分内容|
 |buttons    | 可选 |操作按钮数组，见`buttons`|
+|callback   | 可选 | dialog生成后的回调函数,回传当前dialog对象作为参数 |
 
 ###buttons数组
 |  属性名称  |  是否必选  |             说明             |
