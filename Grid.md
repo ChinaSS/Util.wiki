@@ -1,6 +1,6 @@
 #Grid
 Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`grid.css`
-  
+
 **主要功能点如下：**
 
 1. 自定义Title,工具栏
@@ -98,7 +98,7 @@ define(["FilePath"],function(Grid){
 |  属性  |是否可选|               说明                  |
 | :-----:| :---: |:-----------------------------------:|
 |name     | 必选 |操作名称|
-|class    | 必选 |Icon图标，从[这里](http://fontawesome.io/icons/)选择|
+|icon    | 必选 |Icon图标，从[这里](http://fontawesome.io/icons/)选择|
 |callback | 必选 |点击事件处理函数，通过event.data得到grid对象|
 
 ###data对象数组
