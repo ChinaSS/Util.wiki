@@ -41,6 +41,10 @@ DataSelect({
 ##API
 >以DataSelect接受模块返回对象
 
+**DataSelect( config )**
+调用数据选择插件,初始化配置
+> config参数详细说明请参照上方'参数列表'
+
 **DataSelect.getData( dataId [, type, id ])**
 根据指定条件获取选中数据
 > `DataSelect.getData( dataId )` 获取id为dataId的实例的所有选中数据
