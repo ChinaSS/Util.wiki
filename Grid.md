@@ -55,12 +55,15 @@ define(["FilePath"],function(Grid){
 });
 ```
 ##API
-> `Grid(config)` 初始化表格,返回Grid对象  
-> `Grid.getGrid(id)` 获取Grid对象  
+以Grid接收模块返回对象  
+**Grid(config)** 初始化表格  
+> config请参考下方参数列表
+
+**Grid.getGrid(id)** 获取Grid对象  
 > `Grid.dropCache()` 清空Grid对象缓存  
 > `GridObj.getSelectedRow()` 获取当前Grid对象所有选中数据的数组  
 
-##参数说明
+##参数列表
 |  属性  |是否可选|               说明                  |
 | :-----:| :---: |:-----------------------------------:|
 | id     | 覆盖 |缓存所用id,可再次得到Grid对象,暂由 placeAt 覆盖赋值|
