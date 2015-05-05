@@ -19,7 +19,7 @@
 |dataRefill|可选|数据初始化时,是否回填上次选中数据|
 |simpleData|可选|替换默认数据映射集对象,返回简单数据数组和数据映射集对象|
 |callback|可选|处理选中数据的回调函数,接受返回数据作为参数|
-> 参数使用
+### 参数使用
 ```javascript
 DataSelect({
     id : id, 
@@ -27,7 +27,7 @@ DataSelect({
     title : "数据选择",
     height : "320px",
     width : "800px",
-    tagData : ["user","role"], //参照可选类型列表
+    tagData : ["user","role"], //参考可选类型列表
     hideTag : false,
     realTimeData : false,
     dataRefill : true,
@@ -35,3 +35,5 @@ DataSelect({
     callback : function(data){} //若simpleData为true,则接受两个参数
 });
 ```
+### 可选类型列表
+> user,role,group,post,dept
