@@ -41,7 +41,7 @@ DataSelect({
 ##API
 >以DataSelect接受模块返回对象
 
-**DataSelect.getData( dataId [, type, id])**
+**DataSelect.getData( dataId [, type, id ])**
 根据指定条件获取选中数据
 > `DataSelect.getData( dataId )` 获取id为dataId的实例的所有选中数据
 > `DataSelect.getData( dataId, type )` 获取id为dataId的实例的type类型的选中数据
