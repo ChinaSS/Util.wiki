@@ -27,7 +27,7 @@ DataSelect({
     title : "数据选择",
     height : "320px",
     width : "800px",
-    tagData : ["user","role"], //参考可选类型列表
+    tagData : ["user","role"], //参考可选数据类型
     hideTag : false,
     realTimeData : false,
     dataRefill : true,
@@ -35,5 +35,5 @@ DataSelect({
     callback : function(data){} //若simpleData为true,则接受两个参数
 });
 ```
-**可选类型列表**
+**可选数据类型**
 > user,role,group,post,dept
