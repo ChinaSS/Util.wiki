@@ -29,6 +29,7 @@
 ```
 ##API
 以InputSelect接收模块返回对象  
+
 **InputSelect.getInput( id )** 获取指定id的inputSelect实例  
 > 假设以inputObj接收该实例  
 
