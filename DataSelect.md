@@ -39,7 +39,7 @@ DataSelect({
 > user,role,group,post,dept
 
 ##API
->以DataSelect接受模块返回对象
+以DataSelect接受模块返回对象
 
 **DataSelect( config )**
 调用数据选择插件,初始化配置
