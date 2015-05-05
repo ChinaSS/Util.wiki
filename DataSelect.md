@@ -43,7 +43,7 @@ DataSelect({
 
 **DataSelect( config )**
 调用数据选择插件,初始化配置
-> config参数详细说明请参照上方'参数列表'
+> config参数详细说明请参照上方[参数列表](#参数列表)
 
 **DataSelect.getData( dataId [, type, id ])**
 根据指定条件获取选中数据
