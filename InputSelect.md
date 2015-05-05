@@ -31,13 +31,13 @@
 以InputSelect接收模块返回对象  
 
 **InputSelect.getInput( id )** 获取指定id的inputSelect实例  
-> 假设以inputObj接收该实例  
+> 假设以inputObj接收该实例
 
-**inputObj.refreshPanel(data)** 动态刷新inputPanel面板数据  
-> 接收数据对象数组作为参数  
+**inputObj.refreshPanel( data )** 动态刷新inputPanel面板数据  
+> data为数据对象数组
 
-**inputObj.dataInit(initData)** 动态初始化选中数据  
-> 接收id数组作为参数  
+**inputObj.dataInit( initData )** 动态初始化选中数据  
+> initData为数据ID数组
 
 **inputObj.getCurrentData()** 获取当前组件选中数据  
 
@@ -49,6 +49,7 @@
 |data|必选|数据源,可以为url或者数据数组|
 |searchAble|可选|是否启用文本搜索功能|
 |selectNode|可选|单选时,是否可以选择非叶子节点|
+|simpleData|可选|是否使用简单数据结构|
 |panelCss|可选|样式对象,控制数据面板的宽度和对齐位置|
 |key|可选|数据对象字段转换,替换原有字段|
 |initData|可选|用于初始化的id数组|
