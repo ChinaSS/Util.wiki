@@ -39,7 +39,7 @@ DataSelect({
 > user,role,group,post,dept
 
 ##API
-以DataSelect接受模块返回对象,其接口如下
+>以DataSelect接受模块返回对象
 
 **DataSelect.getData(dataId[,type,id])**
 根据指定条件获取选中数据
