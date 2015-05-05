@@ -43,12 +43,6 @@ DataSelect({
 
 **DataSelect.getData(dataId[,type,id])**
 根据指定条件获取选中数据
-> * DataSelect.getData(dataId)
-
-> 获取id为dataId的实例的所有选中数据
-> * DataSelect.getData(dataId,type)
-
-> 获取id为dataId的实例的type类型的选中数据
-> * DataSelect.getData(dataId,type,id)
-
-> 获取id为dataId的实例的type类型数据中指定id的一条数据
+> `DataSelect.getData(dataId)` 获取id为dataId的实例的所有选中数据
+> `DataSelect.getData(dataId,type)` 获取id为dataId的实例的type类型的选中数据
+> `DataSelect.getData(dataId,type,id)` 获取id为dataId的实例的type类型数据中指定id的一条数据
