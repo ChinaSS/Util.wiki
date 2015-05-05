@@ -1,10 +1,10 @@
-##InputSelect
+##功能说明
 >输入框信息选择组件, 用于在输入框上处理各种信息选择操作, 其功能如下:
 * 单项信息选择, 即select功能
 * 多项信息选择, 即checkbox功能
 * 树状信息选择, 并提供文本检索功能
 
-###调用示例：
+##调用示例：
 ```javascript
   require(["Util/inputSelect"],function(input){
        var inputObj = input({
@@ -27,7 +27,7 @@
        });
   });
 ```
-###API
+##API
 以InputSelect接收模块返回对象  
 **InputSelect.getInput( id )** 获取指定id的inputSelect实例  
 > 假设以inputObj接收该实例  
@@ -40,7 +40,7 @@
 
 **inputObj.getCurrentData()** 获取当前组件选中数据  
 
-###Config对象
+##Config对象
 |属性名称|是否必选|说明|
 |:--------:|:--------:|:--------:|
 |id|必选|页面输入框ID|
