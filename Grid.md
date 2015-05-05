@@ -46,6 +46,9 @@ define(["FilePath"],function(Grid){
                 callback:function(event){}
             }
         ],
+        trEvent:[
+            {type:"click",callback:function(event){console.log("click event");}}
+        ],
         data:[                              //使用已有数据对象
             {Name:"张三1",Sex:"男",Phone:"123456",Email:"zhangsan@gmail.com",Address:"CQ"}
         ]
@@ -56,7 +59,7 @@ define(["FilePath"],function(Grid){
 ```
 ##API
 以Grid接收模块返回对象  
-**Grid(config)** 初始化表格  
+* **Grid(config)** 初始化表格  
 > config请参考下方参数列表
 
 * **Grid.dropCache()** 清空Grid缓存
@@ -81,6 +84,7 @@ define(["FilePath"],function(Grid){
 |pagination|可选|是否启用数据分页|
 |cache|可选|是否启用缓存|
 |realSort|可选|是否启用真排序|
+|trEvent|可选|设置表格行事件|
 |sortParam|内部|排序参数对象,暂时仅支持内部使用|
 |formData|可选|数据请求的额外参数|
 |key|可选|前后台数据对象字段名转换,与pageinfo中字段名对应,key对象属性格式为,{后端字段:前端字段}|
