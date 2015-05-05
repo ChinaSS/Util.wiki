@@ -59,14 +59,14 @@ define(["FilePath"],function(Grid){
 **Grid(config)** 初始化表格  
 > config请参考下方参数列表
 
-**Grid.dropCache()** 清空Grid缓存
+* **Grid.dropCache()** 清空Grid缓存
 
-**Grid.getGrid(id)** 从缓存中获取指定id的Grid对象
+* **Grid.getGrid(id)** 从缓存中获取指定id的Grid对象
 > 假设以gridObj接收Grid对象
 
-**GridObj.getSelectedRow()** 获取当前Grid对象所有选中数据的数组  
-**GridObj.refresh()** 刷新当前表格数据  
-**GridObj.setData(fn)** 设置grid数据
+* **GridObj.getSelectedRow()** 获取当前Grid对象所有选中数据的数组  
+* **GridObj.refresh()** 刷新当前表格数据  
+* **GridObj.setData(fn)** 设置grid数据
 > fn(data)为数据处理函数, 接收grid数据作为参数, 并需(使用者)手动返回处理后数据
 
 ##参数列表
