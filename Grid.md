@@ -72,7 +72,7 @@ define(["FilePath"],function(Grid){
 * **GridObj.refresh()**  
 刷新当前表格数据  
 * **GridObj.setData(fn)**  
-设置grid数据, fn(data)为数据处理函数, 接收grid数据作为参数, 并需(使用者)手动返回处理后数据
+处理grid数据, fn(data)为处理函数, 接收数据data作为参数, 并需(使用者)手动返回处理后数据
 
 ##参数列表
 |  属性  |是否可选|               说明                  |
