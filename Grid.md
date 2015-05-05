@@ -1,4 +1,4 @@
-#Grid
+##功能说明
 Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`grid.css`
 
 **主要功能点如下：**
@@ -11,7 +11,7 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 ##组件展示
 [在线Demo地址](http://chinass.github.io/Util/#gridDemo)
 
-## 样例代码
+##样例代码
 ``` javascript
 define(["FilePath"],function(Grid){
     var config = {
@@ -54,15 +54,13 @@ define(["FilePath"],function(Grid){
     Grid(config);
 });
 ```
-#API说明
-
-##Function调用
+##API
 > `Grid(config)` 初始化表格,返回Grid对象  
 > `Grid.getGrid(id)` 获取Grid对象  
 > `Grid.dropCache()` 清空Grid对象缓存  
 > `GridObj.getSelectedRow()` 获取当前Grid对象所有选中数据的数组  
 
-##Config对象
+##参数说明
 |  属性  |是否可选|               说明                  |
 | :-----:| :---: |:-----------------------------------:|
 | id     | 覆盖 |缓存所用id,可再次得到Grid对象,暂由 placeAt 覆盖赋值|
