@@ -9,7 +9,7 @@
 |参数名称|类型|默认值|详细描述|
 |:-----:|:-----:|:------:|:------:|
 |id|String|必填|用于缓存数据的id,通常为当前触发元素id|
-|tagData|Array|[]|用于选择的数据类型|
+|tagData|Array|必填|用于选择的数据类型|
 |multi|Boolean|false|单选or多选|
 |title|String|"数据选择"|弹出框title,说明当前插件功能|
 |height|String|"320px"|弹出框自身高度|
