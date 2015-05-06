@@ -6,19 +6,19 @@
 * 该插件仅对不同类别数据进行筛选,并不对数据的使用范围进行限定,使用者可以对返回的数据进行任意加工
 
 ##参数列表
-|参数名称|是否必选|详细描述|
-|:-----:|:-----:|:------:|
-|id|必选|用于缓存数据的id,通常为当前触发元素id|
-|tagData|必选|用于选择的数据类型|
-|multi|可选|单选or多选|
-|title|可选|弹出框title,说明当前插件功能|
-|height|可选|弹出框body高度,默认为320px|
-|width|可选|弹出框body宽度,默认为800px|
-|hideTag|可选|只有一个标签(类别)时是否隐藏标签|
-|realTimeData|可选|加载左侧树时,是否强制刷新数据|
-|dataRefill|可选|数据初始化时,是否回填上次选中数据|
-|simpleData|可选|替换默认数据映射集对象,返回简单数据数组和数据映射集对象|
-|callback|可选|处理选中数据的回调函数,接受返回数据作为参数|
+|参数名称|类型|默认值|详细描述|
+|:-----:|:-----:|:-----:|:------:|
+|id|String|必填|用于缓存数据的id,通常为当前触发元素id|
+|tagData|Array|[]|用于选择的数据类型|
+|multi|Boolean|false|单选or多选|
+|title|String|"数据选择"|弹出框title,说明当前插件功能|
+|height|String||弹出框body高度,默认为320px|
+|width|String|弹出框body宽度,默认为800px|
+|hideTag|Boolean|只有一个标签(类别)时是否隐藏标签|
+|realTimeData|Boolean|加载左侧树时,是否强制刷新数据|
+|dataRefill|Boolean|数据初始化时,是否回填上次选中数据|
+|simpleData|Boolean|替换默认数据映射集对象,返回简单数据数组和数据映射集对象|
+|callback|Function|处理选中数据的回调函数,接受返回数据作为参数|
 **参数使用**
 ```javascript
 DataSelect({
