@@ -12,8 +12,8 @@
 |tagData|Array|[]|用于选择的数据类型|
 |multi|Boolean|false|单选or多选|
 |title|String|"数据选择"|弹出框title,说明当前插件功能|
-|height|String|"320px"|弹出框body高度,默认为320px|
-|width|String|"800px"|弹出框body宽度,默认为800px|
+|height|String|"320px"|弹出框自身高度|
+|width|String|"800px"|弹出框body宽度|
 |hideTag|Boolean|false|只有一个标签(类别)时是否隐藏标签|
 |realTimeData|Boolean|false|加载左侧树时,是否强制刷新数据|
 |dataRefill|Boolean|false|数据初始化时,是否回填上次选中数据|
