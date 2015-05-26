@@ -20,7 +20,7 @@ define(["FilePath"],function(Grid){
         pageSize:10,                         //每页数据条数
         title:'人员信息列表',                 //表格Title
         hidden:false,                       //表格是否可隐藏，只显示标题
-        multi:true,                         //单选/多选,false/true;默认为undefined,无单/多选框
+        multi:true,                         //单选/多选,false/true,若未定义则不显示单/多选框
         pagination:true,                    //是否启用数据分页
         cache:false,                        //是否启用缓存
         realSort:false,                     //是否启用真排序
