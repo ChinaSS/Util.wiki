@@ -4,7 +4,7 @@
 ##API
 调用样例：
 ```javascript
-    require(["UtilDir/dialog"],function(Dialog){
+    require(["PDUtilDir/dialog"],function(Dialog){
         //为弹出框增加操作按钮
         var buttons = [];
         buttons.push(
