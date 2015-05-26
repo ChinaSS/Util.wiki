@@ -17,7 +17,7 @@
 |hideTag|Boolean|false|只有一个标签(类别)时是否隐藏标签|
 |realTimeData|Boolean|false|加载左侧树时,是否强制刷新数据|
 |dataRefill|Boolean|false|数据初始化时,是否回填上次选中数据|
-|simpleData|Boolean|false|替换默认数据映射集对象,返回简单数据数组和数据映射集对象|
+|simpleReturnData|Boolean|false|替换默认数据映射集对象,返回简单数据数组和数据映射集对象|
 |callback|Function|undefined|处理选中数据的回调函数,接受返回数据作为参数|
 **参数使用**
 ```javascript
