@@ -9,7 +9,7 @@
   require(["Util/inputSelect"],function(input){
        var inputObj = input({
            id : "inputTest",
-           type : "checkbox",
+           multi : true,
            data : [
                {"id":"105001","name":"北京市","checked":true},
                {"id":"105002","name":"河北省"},
@@ -45,7 +45,7 @@
 |属性名称|是否必选|说明|
 |:--------:|:--------:|:--------:|
 |id|必选|页面输入框ID|
-|type|必选|单/多选,select/checkbox,默认为select|
+|multi|必选|单/多选,false/true,默认为true|
 |data|必选|数据源,可以为url或者数据数组|
 |searchAble|可选|是否启用文本搜索功能|
 |selectNode|可选|单选时,是否可以选择非叶子节点|
