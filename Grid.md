@@ -20,7 +20,7 @@ define(["FilePath"],function(Grid){
         pageSize:10,                         //每页数据条数
         title:'人员信息列表',                 //表格Title
         hidden:false,                       //表格是否可隐藏，只显示标题
-        index:"checkbox",                   //首列为单选[radio]还是多选[checkbox],默认checkbox
+        multi:true,                         //单选/多选,false/true;默认为undefined,无单/多选框
         pagination:true,                    //是否启用数据分页
         cache:false,                        //是否启用缓存
         realSort:false,                     //是否启用真排序
@@ -75,24 +75,24 @@ define(["FilePath"],function(Grid){
 处理grid数据, fn(data)为处理函数, 接收数据data作为参数, 并需使用者手动返回处理后数据(必须)
 
 ##参数列表
-|  属性  |是否可选|               说明                  |
-| :-----:| :---: |:-----------------------------------:|
-| id     | 覆盖 |缓存所用id,可再次得到Grid对象,暂由 placeAt 覆盖赋值|
-|placeAt | 必选 |表格存放的容器id|
-|pageSize| 可选 |每页数据条数，默认10条 |
-|title   | 可选 |表格标题 |  
-|hidden  | 可选 |是否赋值决定是否在title栏启用收起/展开表格内容功能图标,true收起,false展开|
-|index   | 可选 |每列input选择框类型,radio/checkbox|
-|pagination|可选|是否启用数据分页|
-|cache|可选|是否启用缓存|
-|realSort|可选|是否启用真排序|
-|trEvent|可选|设置表格行事件|
-|sortParam|内部|排序参数对象,暂时仅支持内部使用|
-|formData|可选|数据请求的额外参数|
-|key|可选|前后台数据对象字段名转换,与pageinfo中字段名对应,key对象属性格式为,{后端字段:前端字段}|
-|layout  | 必选 | 详见layout对象 |
-|toolbar | 可选 | 详见toolbar对象 |
-|data    | 必选 | 详见data对象    |
+|  属性  |是否必选|类型|               说明                  |
+| :-----:| :---: |:----:|:-----------------------------------:|
+| id     | 覆盖 |"DemoGirdDivId"|缓存所用id,可再次得到Grid对象,暂由 placeAt 覆盖赋值|
+|placeAt | 必选 |"DemoGirdDivId"|表格存放的容器id|
+|pageSize| 可选 |10|每页数据条数，默认10条 |
+|title   | 可选 |人员信息列表|表格标题 |  
+|hidden  | 可选 |false|是否赋值决定是否在title栏启用收起/展开表格内容功能图标,true收起,false展开|
+|multi   | 可选 |无|单选/多选,false/true;默认为undefined,无单/多选框|
+|pagination|可选|true|是否启用数据分页|
+|cache|可选|true|是否启用缓存|
+|realSort|可选|false|是否启用真排序|
+|trEvent|可选|空|设置表格行事件|
+|sortParam|内部|内部|排序参数对象,暂时仅支持内部使用|
+|formData|可选|空|数据请求的额外参数|
+|key|可选|内部|前后台数据对象字段名转换,与pageinfo中字段名对应,key对象属性格式为,{后端字段:前端字段}|
+|layout  | 必选 |空| 详见layout对象 |
+|toolbar | 可选 |空| 详见toolbar对象 |
+|data    | 必选 |空| 详见data对象    |
 
 ###layout对象数组
 >表格列对象数组  
