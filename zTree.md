@@ -6,7 +6,7 @@ zTree功能简介
 ##样例代码
 **treeDemo.js**
 ```javascript
-define(["Util/zTree","jquery"],function(zTree,$){
+define(["PDUtilDir/zTree","jquery"],function(zTree,$){
     var setting = {
         view: {
             selectedMulti:false,

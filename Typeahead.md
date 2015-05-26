@@ -6,7 +6,7 @@ Typeahead功能简介
 ##样例代码
 **TypeaheadDemo.js**
 ```javascript
-define(["Util/typeahead","jquery"],function(typeahead,$){
+define(["PDUtilDir/typeahead","jquery"],function(typeahead,$){
     util.typeahead({    
         id : "TypeaheadId",                                 //inputID
         data : getStaticPath()+"app/data/typeahead.json", //数据地址

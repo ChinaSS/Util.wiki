@@ -6,7 +6,7 @@ TreeDialog
 ##样例代码
 **TreeDialogDemo.js**
 ```javascript
-define(["Util/treeDialog","jquery"],function(treeDialog,$){
+define(["PDUtilDir/treeDialog","jquery"],function(treeDialog,$){
     var nodeObj;    /* treeDialog所需数据, JSON对象 or 数据url地址 */
 
     /* 获取数据 */

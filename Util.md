@@ -6,14 +6,14 @@
 
 ## alert方法
 ``` javascript
-  require(["Util/util"],function(util){
+  require(["PDUtilDir/util"],function(util){
       util.alert("提示消息");
   });
 ```
 
 ## confirm方法
 ``` javascript
-  require(["Util/util"],function(util){
+  require(["PDUtilDir/util"],function(util){
       util.confirm("确认提交?",function(){
         //点击确定调用
 
@@ -33,7 +33,7 @@
  *   afterLoad : function(dialog){},   //afterDialogLoaded callback
  * }
  */
-require(["Util/util"],function(util){
+require(["PDUtilDir/util"],function(util){
    util.contentDialog({
         template : getStaticPath()+"app/views/contentDialog.html",
         afterLoad : function(dialog){
@@ -58,7 +58,7 @@ require(["Util/util"],function(util){
 
 ####样例
 ``` javascript
-  require(["Util/util"],function(util){
+  require(["PDUtilDir/util"],function(util){
       util.slidebar({
           id:"resourceEditPanel",
           width:"500px",
@@ -76,7 +76,7 @@ require(["Util/util"],function(util){
 
 ####占位替换样例
 ``` javascript
-  require(["Util/util"],function(util){
+  require(["PDUtilDir/util"],function(util){
       var temp  = "<span><%=title%></span>"
       var model = {title:"hi"}
       //第一个参数可以为id或为字符串，第二个参数为模型
@@ -106,7 +106,7 @@ require(["Util/util"],function(util){
 
 ``` javascript
   //js代码
-  require(["Util/util"],function(util){
+  require(["PDUtilDir/util"],function(util){
       //更新导航条
       var breadcrumb_items = [];
       //循环追加内容

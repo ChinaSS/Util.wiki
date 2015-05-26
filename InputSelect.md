@@ -6,7 +6,7 @@
 
 ##调用示例：
 ```javascript
-  require(["Util/inputSelect"],function(input){
+  require(["PDUtilDir/inputSelect"],function(input){
        var inputObj = input({
            id : "inputTest",
            multi : true,

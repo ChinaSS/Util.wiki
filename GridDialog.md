@@ -6,7 +6,7 @@ GridDialog功能简介
 ##样例代码
 **GridDialogDemo.js**
 ```javascript
-define(["Util/gridDialog","jquery"],function(gridDialog,$){
+define(["PDUtilDir/gridDialog","jquery"],function(gridDialog,$){
     var config = {
         id:"DemoOne",
         placeAt:"DemoGirdDivId",                    //存放Grid的容器ID

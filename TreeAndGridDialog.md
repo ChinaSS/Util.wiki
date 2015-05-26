@@ -6,7 +6,7 @@ TreeAndGridDialog
 ##样例代码
 **TreeAndGridDialogDemo.js**
 ```javascript
-define(["Util/treeAndGridDialog","jquery"],function(treeAndGridDialog,$){
+define(["PDUtilDir/treeAndGridDialog","jquery"],function(treeAndGridDialog,$){
     var grid = {
         id:"DemoOne",
         placeAt:"DemoGirdDivId",                    //存放Grid的容器ID
