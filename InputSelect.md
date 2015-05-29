@@ -49,7 +49,7 @@
 |data|必选|数据源,可以为url或者数据数组|
 |searchAble|可选|是否启用文本搜索功能|
 |selectNode|可选|单选时,是否可以选择非叶子节点|
-|simpleData|可选|是否使用简单数据结构|
+|simpleData|可选|树状数据的简单数据结构,使用时应在key中设置pid,rootId(默认为root)|
 |panelCss|可选|样式对象,控制数据面板的宽度和对齐位置|
 |key|可选|数据对象字段转换,替换原有字段|
 |initData|可选|用于初始化的id数组|
