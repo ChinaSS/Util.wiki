@@ -11,15 +11,6 @@
 ##BaseDialog
 基础弹出框组件，基于bootstrap的**模态框组件**
 详请见[BaseDialog API](BaseDialog)文档
-##TreeDialog
-带有树结构数据的弹出框组件
-详请见[TreeDialog API](TreeDialog)文档
-##GridDialog
-带有表格数据的弹出框组件
-详请见[GridDialog API](GridDialog)文档
-##TreeAndGridDialog
-带有树结构数据和表格数据的弹出框组件
-详情见[TreeAndGridDialog API](TreeAndGridDialog)文档
 ##Typeahead
 匹配输入内容并提供自动补全信息的插件
 详情见[Typeahead API](Typeahead)文档
