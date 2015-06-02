@@ -8,9 +8,9 @@
 ##Grid
 具有丰富API的表格组件
 详请见[Grid API](Grid)文档
-##BaseDialog
+##Dialog
 基础弹出框组件，基于bootstrap的**模态框组件**
-详请见[BaseDialog API](BaseDialog)文档
+详请见[Dialog API](Dialog)文档
 ##Typeahead
 匹配输入内容并提供自动补全信息的插件
 详情见[Typeahead API](Typeahead)文档
