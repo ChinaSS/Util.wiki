@@ -28,6 +28,7 @@ define(["FilePath"],function(Grid){
             field: null,
             order: "desc"
         },
+        index:false,                        //是否显示列序号
         formData:{},                        //数据请求的额外参数
         key:{},                             //前后台字段名转换
         layout:[                            //表格字段数组
@@ -36,6 +37,7 @@ define(["FilePath"],function(Grid){
                 field:"Field",
                 width:"10%",
                 align:"center",
+                sort:true,
                 format:function(obj){//obj为当前行数据对象}
             }
         ],
@@ -83,6 +85,7 @@ define(["FilePath"],function(Grid){
 |title   | 可选 |人员信息列表|表格标题 |  
 |hidden  | 可选 |false|是否赋值决定是否在title栏启用收起/展开表格内容功能图标,true收起,false展开|
 |multi   | 可选 |无|单选/多选,false/true;默认为undefined,无单/多选框|
+|index   | 可选 |false|是否显示列序号|
 |pagination|可选|true|是否启用数据分页|
 |cache|可选|true|是否启用缓存|
 |realSort|可选|false|是否启用真排序|
@@ -101,6 +104,7 @@ define(["FilePath"],function(Grid){
 | :-----:| :---: |:-----------------------------------:|
 |name   | 必选 |列标题名称|
 |field  | 可选 |列字段名,与后端匹配,设置时该列可排序|
+|sort   | 可选 |列字段是否可排序 |
 |width  | 可选 |列宽度,像素/百分比|
 |format | 可选 |列值格式化函数,接受每一行的数据对象|
 |click  | 可选 |列点击事件处理函数|
