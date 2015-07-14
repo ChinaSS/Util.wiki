@@ -46,7 +46,7 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 若不设置该字段,则表格初始化时,没有数据选择功能
 * **cache** 类型:Boolean,默认值:true  
 是否缓存表格对象
-* **pagination** 类型:Boolean,默认值:true
+* **pagination** 类型:Boolean,默认值:true  
 设置表格是否分页
 * **layout** 类型:Array  
 设置表格列属性,如下  
