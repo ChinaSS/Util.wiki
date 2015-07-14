@@ -13,10 +13,22 @@ Typeahead
 * **btn** - 类型:String  
 不设置该属性, 则不启用按钮  
 设置该属性, 则启用按钮, 属性值为按钮名称
-
-|data|object,string|null|JSON对象或是数据URL地址|
-|lazyMatch|boolean|true|是否启用延迟匹配,优化查询性能|
-|filter|boolean|false|是否启用前端匹配筛选|
-|key|obj|{id:"id",data:"data"}|数据对象字段转换,替换原有字段|
-|dataFormat|obj|null|自定义每列的数据显示格式的对象数组,每个对象定义一列数据,对象字段key为转换后的字段名|
-|callback|function|null|处理选中数据的回调函数,接受一个数据参数|
+* **data** - 类型:String|Array  
+设置组件数据源,有两种类型:  
+    * String - 远程数据源地址
+    * Object - 前端数据源数组
+* **lazyMatch** - 类型:Boolean, 默认值:true  
+是否启用延迟匹配
+* **key** - 类型:Object (历史遗留问题,适当时候调整api)  
+设置字段转换map对象, 属性如下  
+    * id - 数据ID字段
+    * data - 数据文本字段
+* **dataFormat** - 类型:Array (历史遗留问题,适当时候调整api)  
+数据字段对象数组, 设置每个字段的输出格式, 属性如下  
+    * name - 标题名
+    * field - 字段名
+    * width - 内容宽度
+* **panelCss** - 类型:Object (不推荐使用)  
+一种怪异的对于内容显示不全的解决方案, 属性如下
+    * width - 类型:Number, 数据面板宽度, 相对于输入框宽度的倍数
+    * align - 类型:String, 数据面板对齐方向, left|right
