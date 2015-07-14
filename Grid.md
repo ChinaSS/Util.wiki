@@ -48,8 +48,14 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 是否缓存表格对象
 * **pagination** - 类型:Boolean,默认值:true  
 设置表格是否分页
-* **layout** - 类型:Array  
-设置表格列属性,如下  
+* **toolbar** - 类型:Array(obj)  
+配置表格工具栏,对象数组,属性如下
+    * id - 按钮ID
+    * name - 按钮名称
+    * icon - 按钮图标
+    * callback - 按钮触发点击事件时的回调函数
+* **layout** - 类型:Array(obj)  
+配置表格列属性,对象数组,属性如下  
     * name - 列标题
     * field - 字段名
     * width - 列宽度 (ps:最小像素宽度30px)
