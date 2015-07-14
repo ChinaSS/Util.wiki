@@ -49,7 +49,7 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 * **pagination** 类型:Boolean,默认值:true
 设置表格是否分页
 * **layout** 类型:Array  
-设置表格列信息  
+设置表格列属性,如下  
     * name 列标题
     * field 字段名
     * width 列宽度
