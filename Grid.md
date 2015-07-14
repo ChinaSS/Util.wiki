@@ -30,13 +30,13 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 查询函数,设置了查询字段后有效;获取查询面板数据,向url发送查询请求,接受查询数据并执行callback函数
 
 ##参数列表
-* id  **类型**:String  
+* id **String** 
 必填,定位页面元素锚点,初始化表格的唯一标示
+* pageSize **String**
 
 |  属性  |是否必选|类型|               说明                  |
 | :-----:| :---: |:----:|:-----------------------------------:|
 | id     | 覆盖 |"DemoGirdDivId"|缓存所用id,可再次得到Grid对象,暂由 placeAt 覆盖赋值|
-|placeAt | 必选 |"DemoGirdDivId"|表格存放的容器id|
 |pageSize| 可选 |10|每页数据条数，默认10条 |
 |title   | 可选 |人员信息列表|表格标题 |  
 |hidden  | 可选 |false|是否赋值决定是否在title栏启用收起/展开表格内容功能图标,true收起,false展开|
