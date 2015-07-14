@@ -1,6 +1,5 @@
-****##功能说明
+##功能说明  
 Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`grid.css`, 主要功能如下:
-
 1. 自定义工具栏
 2. 自定义查询字段
 3. 前/后端排序
@@ -8,16 +7,15 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 5. 数据动态设置/刷新
 6. 列可拖动,动态调整列宽
 7. 行事件绑定
-
 ##API
-##公共函数
+###公共函数
 **Grid(config)**  
 初始化表格,config请参考下方参数列表  
 **Grid.dropCache()**  
 清空Grid缓存  
 **Grid.getGrid(id)**  
 从缓存中获取指定id的Grid对象
-##对象函数
+###对象函数
 **gridObj.getSelectedRow()**  
 获取当前Grid所有选中数据  
 **gridObj.clearAllCheckedRow()**  
@@ -29,7 +27,7 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 **gridObj.search(url,callback)**  
 查询函数,设置了查询字段后有效;获取查询面板数据,向url发送查询请求,接受查询数据并执行callback函数
 
-##参数列表
+###参数列表
 * **id** - 类型:String  
 必填,定位页面元素锚点,初始化表格的唯一标示
 * **pageSize** - 类型:Number,默认值:10  
