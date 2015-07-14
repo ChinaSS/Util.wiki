@@ -19,11 +19,15 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 从缓存中获取指定id的Grid对象
 ##对象函数
 **gridObj.getSelectedRow()**  
-获取当前Grid对象所有选中数据的数组  
+获取当前Grid所有选中数据  
+**gridObj.clearAllCheckedRow()**  
+清除当前Grid所有选中数据  
 **gridObj.refresh()**  
 刷新当前表格数据  
 **gridObj.setData(fn)**  
-处理grid数据, fn(data)为处理函数, 接收数据data作为参数, 并需使用者手动返回处理后数据data(必须)
+处理grid数据, fn(data)为处理函数, 接收数据data作为参数, 并需使用者手动返回处理后数据data(必须)  
+**gridObj.search(url,callback)**  
+查询函数,设置了查询字段后有效;获取查询面板数据,向url发送查询请求,接受查询数据并执行callback函数
 
 ##参数列表
 |  属性  |是否必选|类型|               说明                  |
