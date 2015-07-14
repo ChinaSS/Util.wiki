@@ -1,5 +1,6 @@
 ##功能说明  
-Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`grid.css`, 主要功能如下:  
+Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`grid.css`, 主要功能如下:
+
 1 自定义工具栏
 2 自定义查询字段
 3 前/后端排序
@@ -7,6 +8,7 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 5 数据动态设置/刷新
 6 列可拖动,动态调整列宽
 7 行事件绑定
+
 ##API
 ###公共函数
 **Grid(config)**  
