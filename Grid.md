@@ -30,14 +30,11 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 查询函数,设置了查询字段后有效;获取查询面板数据,向url发送查询请求,接受查询数据并执行callback函数
 
 ##参数列表
-* id  
-**类型**:String  
+* **id** 类型:String  
 必填,定位页面元素锚点,初始化表格的唯一标示
-* pageSize  
-**类型**:Number,**默认值**:5  
+* **pageSize** 类型:Number, 默认值:5  
 规定每页显示的数据条数
-* title  
-**类型**:String  
+* **title** 类型:String  
 设置表格标题
 
 |  属性  |是否必选|类型|               说明                  |
