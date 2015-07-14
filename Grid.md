@@ -34,6 +34,8 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`,`jquery`, 主要�
 规定表格(每页,若设置分页)显示的数据条数
 * **title** - 类型:String  
 设置表格标题
+* **index** - 类型:Boolean  
+是否显示行数
 * **hidden** - 类型:Boolean  
 表格初始化时, 显示或隐藏状态  
 若不设置该字段, 则表格默认显示  
