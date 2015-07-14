@@ -10,9 +10,9 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 7. 行事件绑定
 
 ##API
-##公共函数  
+##公共函数
 **Grid(config)**  
-初始化表格, config请参考下方参数列表`
+初始化表格, config请参考下方参数列表
 **Grid.dropCache()**  
 清空Grid缓存
 **Grid.getGrid(id)**  
