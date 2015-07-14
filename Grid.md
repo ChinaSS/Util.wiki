@@ -53,8 +53,8 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
     * name - 列标题
     * field - 字段名
     * width - 列宽度(ps:最小像素宽度30px)
-    * align | 列文字对齐方向
-    * sort | 列数据是否可排序
-    * searchType | 查询数据类型,只有设置了该属性的列字段才会参与数据查询
-    * click(fn) | 列数据可点击,回调函数
-    * format(fn) | 列数据格式化函数,传入行数据,返回处理后的字符串
+    * align : 列文字对齐方向
+    * sort : 列数据是否可排序
+    * searchType : 查询数据类型,只有设置了该属性的列字段才会参与数据查询
+    * click(fn) : 列数据可点击,回调函数
+    * format(fn) : 列数据格式化函数,传入行数据,返回处理后的字符串
