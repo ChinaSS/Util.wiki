@@ -68,5 +68,5 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 配置表格数据源,该字段有两种类型:  
     * Array - 数据对象数组,前端数据,假分页
     * Object - 远程数据源对象,有type和value两个属性,type值为"URL",value值为远程地址,真分页
-* **key** - 类型:Object
-转换前后台数据字段,**该对象**的key为后台字段,value为前端字段
+* **key** - 类型:Object  
+转换前后台数据字段,> 该对象的key为后台字段,value为前端字段
