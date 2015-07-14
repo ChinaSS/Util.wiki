@@ -32,23 +32,23 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 ##参数列表
 * **id** - 类型:String  
 必填,定位页面元素锚点,初始化表格的唯一标示
-* **pageSize** - 类型:Number, 默认值:10  
+* **pageSize** - 类型:Number,默认值:10  
 规定表格(每页,若设置分页)显示的数据条数
-* **title** 类型:String  
+* **title** - 类型:String  
 设置表格标题
-* **hidden** 类型:Boolean  
+* **hidden** - 类型:Boolean  
 表格初始化时,显示或隐藏状态  
 若不设置该字段,则表格默认显示  
 若设置该字段为true/false,则初始化时会增加控制显示/隐藏的按钮  
-* **multi** 类型:Boolean  
+* **multi** - 类型:Boolean  
 表格是否单选/多选  
 若设置该字段值为true/false,则表格初始化时,每行数据前增加多选/单选框  
 若不设置该字段,则表格初始化时,没有数据选择功能
-* **cache** 类型:Boolean,默认值:true  
+* **cache** - 类型:Boolean,默认值:true  
 是否缓存表格对象
-* **pagination** 类型:Boolean,默认值:true  
+* **pagination** - 类型:Boolean,默认值:true  
 设置表格是否分页
-* **layout** 类型:Array  
+* **layout** - 类型:Array  
 设置表格列属性,如下  
     * name - 列标题
     * field - 字段名
