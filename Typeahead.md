@@ -28,6 +28,8 @@ Typeahead
     * name - 标题名
     * field - 字段名
     * width - 内容宽度
+* **callback** - 类型:Function  
+选中数据后的处理函数
 * **panelCss** - 类型:Object (不推荐使用)  
 一种怪异的对于内容显示不全的解决方案, 属性如下
     * width - 类型:Number, 数据面板宽度, 相对于输入框宽度的倍数
