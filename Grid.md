@@ -12,9 +12,9 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 ##API
 ##公共函数
 **Grid(config)**  
-初始化表格, config请参考下方参数列表
+初始化表格,config请参考下方参数列表  
 **Grid.dropCache()**  
-清空Grid缓存
+清空Grid缓存  
 **Grid.getGrid(id)**  
 从缓存中获取指定id的Grid对象
 ##对象函数
