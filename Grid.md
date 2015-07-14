@@ -48,49 +48,9 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 是否缓存表格对象
 * **pagination** 类型:Boolean,默认值:true
 设置表格是否分页
-* **layout** 类型:Array
-设置表格列字段信息  
-    * 测试
-|  属性  |是否必选|类型|               说明                  |
-| :-----:| :---: |:----:|:-----------------------------------:|
-| id     | 覆盖 |"DemoGirdDivId"|缓存所用id,可再次得到Grid对象,暂由 placeAt 覆盖赋值|
-|pageSize| 可选 |10|每页数据条数，默认10条 |
-|title   | 可选 |人员信息列表|表格标题 |  
-|hidden  | 可选 |false|是否赋值决定是否在title栏启用收起/展开表格内容功能图标,true收起,false展开|
-|multi   | 可选 |无|单选/多选,false/true;默认为undefined,无单/多选框|
-|index   | 可选 |false|是否显示列序号|
-|pagination|可选|true|是否启用数据分页|
-|cache|可选|true|是否启用缓存|
-|realSort|可选|false|是否启用真排序|
-|trEvent|可选|空|设置表格行事件|
-|sortParam|内部|内部|排序参数对象,暂时仅支持内部使用|
-|formData|可选|空|数据请求的额外参数|
-|key|可选|内部|前后台数据对象字段名转换,与pageinfo中字段名对应,key对象属性格式为,{后端字段:前端字段}|
-|layout  | 必选 |空| 详见layout对象 |
-|toolbar | 可选 |空| 详见toolbar对象 |
-|data    | 必选 |空| 详见data对象    |
-
-###layout对象数组
->表格列对象数组  
-
-|  属性  |是否可选|               说明                  |
-| :-----:| :---: |:-----------------------------------:|
-|name   | 必选 |列标题名称|
-|field  | 可选 |列字段名,与后端匹配,设置时该列可排序|
-|sort   | 可选 |列字段是否可排序 |
-|width  | 可选 |列宽度,像素/百分比|
-|format | 可选 |列值格式化函数,接受每一行的数据对象|
-|click  | 可选 |列点击事件处理函数|
-
-###toolbar对象数组
->操作栏按钮对象的数组，
-
-|  属性  |是否可选|               说明                  |
-| :-----:| :---: |:-----------------------------------:|
-|name     | 必选 |操作名称|
-|icon    | 必选 |Icon图标，从[这里](http://fontawesome.io/icons/)选择|
-|callback | 必选 |点击事件处理函数，通过event.data得到grid对象|
-
-###data对象数组
-> data为直接数据源时,其对象的属性与layout数组对象中的field属性一一对应  
-> data为远程数据源地址时，其格式为:`data:{type:"URL",value:"url"}`  
+* **layout** 类型:Array  
+设置表格列信息  
+    * name 列标题
+    * field 字段名
+    * click(fn) 列数据可点击,回调函数
+    * format(fn) 列数据格式化函数,传入行数据,返回处理后的字符串
