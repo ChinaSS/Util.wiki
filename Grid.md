@@ -64,3 +64,7 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
     * searchType - 查询数据类型,只有设置了该属性的列字段才会参与数据查询
     * click(fn) - 列数据可点击,回调函数
     * format(fn) - 列数据格式化函数,传入行数据,返回处理后的字符串
+* **data** - 类型:Array|Object  
+配置表格数据源,该字段有两种类型:  
+    * Array - 数据对象数组,前端数据,假分页
+    * Object - 远程数据源对象,有type和value两个属性,type值为"URL",value值为远程地址,真分页
