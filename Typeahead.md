@@ -1,39 +1,19 @@
 Typeahead
 ==========
-Typeahead功能简介
-##样例效果
-[在线demo地址](http://chinass.github.io/Util/#TypeaheadDemo)
-##样例代码
-**TypeaheadDemo.js**
-```javascript
-define(["PDUtilDir/typeahead","jquery"],function(typeahead,$){
-    util.typeahead({    
-        id : "TypeaheadId",                                 //inputID
-        data : getStaticPath()+"app/data/typeahead.json", //数据地址
-        key:{
-            id : "id",
-            data : "data"
-        },
-        dataFormat : [ 
-            {key:"id",field:"ID"},
-            {key:"data",field:"DATA"}
-        ],
-        callback : function(data){                          //回调函数
-            alert(data);
-        }
-    });
-});
-```
-##API说明
-通过javascript函数调用Typeahead:
-```javascript
-typeahead(config);
-```
-###config参数
-|名称|类型|默认值|描述									|
-|:---:|:---:|:---:|:---------:|
-|id|string|null|锚点id,在该元素处初始化typeahead|
-|btn|string|""|button名称, 是否赋值判断是否启用button|
+功能简介
+根据输入内容自动匹配搜索结果,依赖`jQuery`,`bootstrap`等
+##API
+###公共函数
+**Typeahead(config)**  
+初始化函数,config请参考下方参数列表
+###参数列表
+
+* **id(必填)** - 类型:String  
+定位页面元素锚点, 初始化组件的唯一标示
+* **btn** - 类型:String  
+不设置该属性, 则不启用按钮  
+设置该属性, 则启用按钮, 属性值为按钮名称
+
 |data|object,string|null|JSON对象或是数据URL地址|
 |lazyMatch|boolean|true|是否启用延迟匹配,优化查询性能|
 |filter|boolean|false|是否启用前端匹配筛选|
