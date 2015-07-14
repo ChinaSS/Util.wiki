@@ -36,7 +36,7 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 规定每页显示的数据条数
 * **title** 类型:String  
 设置表格标题
-* **hidden** 类型:Boolean
+* **hidden** 类型:Boolean  
 控制表格初始化时,显示或隐藏状态;  
 若不设置,默认显示;若设置true/false,则初始化时会增加控制显示/隐藏的按钮  
 
