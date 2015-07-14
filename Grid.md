@@ -1,7 +1,5 @@
 ##功能说明
-Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`grid.css`
-
-**主要功能**
+Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`grid.css`, 主要功能如下:
 
 1. 自定义工具栏
 2. 自定义查询字段
@@ -11,70 +9,21 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`、`jquery`、`gri
 6. 列可拖动,动态调整列宽
 7. 行事件绑定
 
-##样例代码
-``` javascript
-define(["FilePath"],function(Grid){
-    var config = {
-        id:"DemoOne",                        //用于缓存的ID,=placeAt
-        placeAt:"DemoGirdDivId",             //存放Grid的容器ID
-        pageSize:10,                         //每页数据条数
-        title:'人员信息列表',                 //表格Title
-        hidden:false,                       //表格是否可隐藏，只显示标题
-        multi:true,                         //单选/多选,false/true,若未定义则不显示单/多选框
-        pagination:true,                    //是否启用数据分页
-        cache:false,                        //是否启用缓存
-        realSort:false,                     //是否启用真排序
-        sortParam:{                         //排序参数对象
-            field: null,
-            order: "desc"
-        },
-        index:false,                        //是否显示列序号
-        formData:{},                        //数据请求的额外参数
-        key:{},                             //前后台字段名转换
-        layout:[                            //表格字段数组
-            {
-                name:"Name",
-                field:"Field",
-                width:"10%",
-                align:"center",
-                sort:true,
-                format:function(obj){//obj为当前行数据对象}
-            }
-        ],
-        toolbar:[                           //自定义工具栏
-            {
-                name:"添加",
-                class:"fa-plus-circle",
-                callback:function(event){}
-            }
-        ],
-        trEvent:[
-            {type:"click",callback:function(event){console.log("click event");}}
-        ],
-        data:[                              //使用已有数据对象
-            {Name:"张三1",Sex:"男",Phone:"123456",Email:"zhangsan@gmail.com",Address:"CQ"}
-        ]
-        //使用远程url作为数据源时,格式为 data:{type:"URL",value:"url"}
-    };
-    Grid(config);
-});
-```
 ##API
-假设以Grid接收模块返回对象  
-* **Grid(config)**  
+##公共函数
+**Grid(config)**  
 初始化表格, config请参考下方参数列表`
-* **Grid.dropCache()**  
+**Grid.dropCache()**  
 清空Grid缓存
-* **Grid.getGrid(id)**  
+**Grid.getGrid(id)**  
 从缓存中获取指定id的Grid对象
-
-假设以gridObj接收Grid对象
-* **GridObj.getSelectedRow()**  
+##对象函数
+**gridObj.getSelectedRow()**
 获取当前Grid对象所有选中数据的数组  
-* **GridObj.refresh()**  
+**gridObj.refresh()**
 刷新当前表格数据  
-* **GridObj.setData(fn)**  
-处理grid数据, fn(data)为处理函数, 接收数据data作为参数, 并需使用者手动返回处理后数据(必须)
+**gridObj.setData(fn)**
+处理grid数据, fn(data)为处理函数, 接收数据data作为参数, 并需使用者手动返回处理后数据data(必须)
 
 ##参数列表
 |  属性  |是否必选|类型|               说明                  |
