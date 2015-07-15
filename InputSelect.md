@@ -21,17 +21,21 @@
 **inputObj.getCurrentData()**   
 >获取当前组件选中数据
 
-##参数对象
-|属性名称|是否必选|说明|
-|:--------:|:--------:|:--------:|
-|id|必选|页面输入框ID|
-|multi|必选|单/多选,false/true,默认为true|
-|data|必选|数据源,可以为url或者数据数组|
-|searchAble|可选|是否启用文本搜索功能|
-|selectNode|可选|单选时,是否可以选择非叶子节点|
-|simpleData|可选|树状数据的简单数据结构,使用时应在key中设置pid,rootId(默认为root)|
-|panelCss|可选|样式对象,控制数据面板的宽度和对齐位置|
-|key|可选|数据对象字段转换,替换原有字段|
+##参数列表
+* **id** - String  
+必填, 定位页面元素锚点, 组件实例的唯一标示
+* **multi** - Boolean, 默认值:false  
+设置选择模式, 单选/多选
+* **searchAble** - Boolean, 默认值:false  
+是否启用文本搜索功能
+* **simpleData** - Boolean  
+是否启用简单数据结构, 启用时应在key中配置pid&rootId (rootId默认为root)
+* **key** - Object  
+数据对象字段转换,替换原有字段
+* **data** - String|Array  
+设置组件数据源, 有两种类型:  
+    * String : 远程数据源地址(URL)
+    * Array : 前端数据对象数组
 |initData|可选|用于初始化的id数组|
 |callback|可选|当节点选择完毕时的回调函数,传入参数为当前选中数据的id数组&obj数组|
 |onSelect|可选|当节点选择完毕时的回调函数,传入参数为当前选中数据对象|
