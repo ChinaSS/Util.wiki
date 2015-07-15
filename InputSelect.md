@@ -12,10 +12,10 @@
 >获取指定id的inputSelect实例
 
 ###对象函数
-**inputObj.refreshPanel( data )**  
+**inputObj.refreshPanel( objArray )**  
 >接收数据对象数组, 动态刷新Panel面板数据
 
-**inputObj.dataInit( initData )** 
+**inputObj.dataInit( idArray )** 
 >接收数据ID数组, 动态初始化选中数据
 
 **inputObj.getCurrentData()**   
@@ -38,5 +38,5 @@
     * Array : 前端数据对象数组
 * **initData** - Array (不推荐使用, 已由对象函数dataInit替代)  
 设置初始化时选中数据的id数组
-* **callback** - Function  
+* **callback** - Function, 参数(idArray,objArray)  
 选中数据改变时, 执行的回调函数, 接收参数为选中数据的**ID数组**和**数据对象数组**
