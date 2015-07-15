@@ -38,5 +38,5 @@
     * Array : 前端数据对象数组
 * **initData** - Array (不推荐使用, 已由对象函数dataInit替代)  
 设置初始化时选中数据的id数组
-* **callback** - Function, 参数(idArray,objArray)  
+* **callback** - Function, 参数:(idArray,objArray)  
 选中数据改变时, 执行的回调函数, 接收参数为选中数据的**ID数组**和**数据对象数组**
