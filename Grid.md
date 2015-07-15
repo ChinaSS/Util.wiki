@@ -33,7 +33,7 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`,`jquery`, 主要�
 **gridObj.setData(fn)**  
 >处理grid数据, fn(data)为处理函数, 接收数据data作为参数, 并需使用者手动返回处理后数据data(必须)
 
-###参数列表
+##参数列表
 
 * **id(必填)** - 类型:String  
 定位页面元素锚点, 初始化表格的唯一标示
