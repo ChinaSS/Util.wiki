@@ -36,33 +36,7 @@
 设置组件数据源, 有两种类型:  
     * String : 远程数据源地址(URL)
     * Array : 前端数据对象数组
-|initData|可选|用于初始化的id数组|
-|callback|可选|当节点选择完毕时的回调函数,传入参数为当前选中数据的id数组&obj数组|
-|onSelect|可选|当节点选择完毕时的回调函数,传入参数为当前选中数据对象|
-
-###data数据结构
-```javascript
-data = [
-    {
-        id : "1",
-        name:"国籍",
-        data:[
-            {id:"101",name:"美国",checked:true},
-            {id:"102",name:"英国"},
-            {id:"103",name:"韩国",checked:true},
-            {id:"104",name:"德国"},
-            {
-                id:"105",
-                name:"中国",
-                data:[
-                    {id:"105001",name:"北京市",checked:true},
-                    {id:"105002",name:"河北省"},
-                    {id:"105003",name:"河南省",checked:true},
-                    {id:"105004",name:"辽宁省"},
-                    {id:"105005",name:"上海市",checked:true},
-                ]
-            }
-        ]
-    }
-];
-```
+* **initData** - Array (不推荐使用, 已由对象函数dataInit替代)  
+设置初始化时选中数据的id数组
+* **callback** - Function  
+选中数据改变时, 执行的回调函数, 接收参数为选中数据的**ID数组**和**数据对象数组**
