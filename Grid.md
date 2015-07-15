@@ -1,31 +1,38 @@
 ##功能说明  
 >Grid为数据列表组件，遵循AMD标准，依赖`boostrap`,`jquery`, 主要功能如下:
 
->1. 自定义工具栏
->2. 自定义查询字段
->3. 前/后端排序
->4. 表格数据分页
->5. 数据动态设置/刷新
->6. 列可拖动, 动态调整列宽
->7. 表格行事件绑定
+1. 自定义工具栏
+2. 自定义查询字段
+3. 前/后端排序
+4. 表格数据分页
+5. 数据动态设置/刷新
+6. 列可拖动, 动态调整列宽
+7. 表格行事件绑定
 
 ##API
 ###公共函数
 **Grid(config)**  
-初始化表格, config请参考下方参数列表  
+>初始化表格, config请参考下方参数列表  
+
 **Grid.dropCache()**  
-清空Grid缓存  
+>清空Grid缓存  
+
 **Grid.getGrid(id)**  
-从缓存中获取指定id的Grid对象
+>从缓存中获取指定id的Grid对象
+
 ###对象函数
 **gridObj.getSelectedRow()**  
-获取当前Grid所有选中数据  
+>获取当前Grid所有选中数据  
+
 **gridObj.clearAllCheckedRow()**  
-清除当前Grid所有选中数据  
+>清除当前Grid所有选中数据  
+
 **gridObj.refresh()**  
-刷新当前表格数据  
+>刷新当前表格数据  
+
 **gridObj.setData(fn)**  
-处理grid数据, fn(data)为处理函数, 接收数据data作为参数, 并需使用者手动返回处理后数据data(必须)
+>处理grid数据, fn(data)为处理函数, 接收数据data作为参数, 并需使用者手动返回处理后数据data(必须)
+
 ###参数列表
 
 * **id(必填)** - 类型:String  
