@@ -1,8 +1,9 @@
 ##功能说明
->输入框信息选择组件, 用于在输入框上处理各种信息选择操作, 其功能如下:
-* 单项信息选择, 即select功能
-* 多项信息选择, 即checkbox功能
-* 树状信息选择, 并提供文本检索功能
+>用于处理各种信息选择操作, 具体功能如下:
+* 支持单选/多选功能
+* 多选时, 支持直接在input框上删除单个选项
+* 支持已选数据初始化
+* 支持对待选信息的文本检索功能
 
 ##调用示例：
 ```javascript
@@ -28,14 +29,12 @@
   });
 ```
 ##API
-以InputSelect接收模块返回对象  
-
-**InputSelect.getInput( id )** 获取指定id的inputSelect实例  
-> 假设以inputObj接收该实例
-
-**inputObj.refreshPanel( data )** 动态刷新inputPanel面板数据  
-> data为数据对象数组
-
+###公共函数
+**InputSelect.getInput( id )**  
+> 获取指定id的inputSelect实例
+###对象函数
+**inputObj.refreshPanel( data )**  
+> 动态刷新inputPanel面板数据, 接收前端数据集作为参数
 **inputObj.dataInit( initData )** 动态初始化选中数据  
 > initData为数据ID数组
 
