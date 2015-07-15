@@ -35,33 +35,37 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`,`jquery`, 主要�
 
 ##参数列表
 
-* **id(必填)** - 类型:String  
+* **id(必填)** - String  
 定位页面元素锚点, 初始化表格的唯一标示
-* **pageSize** - 类型:Number, 默认值:10  
+* **pageSize** - Number, 默认值:10  
 规定表格(每页,若设置分页)显示的数据条数
-* **title** - 类型:String  
+* **title** - String  
 设置表格标题
-* **index** - 类型:Boolean  
+* **index** - Boolean  
 是否显示行数
-* **hidden** - 类型:Boolean  
+* **hidden** - Boolean  
 表格初始化时, 显示或隐藏状态  
 若不设置该字段, 则表格默认显示  
 若设置该字段为true/false, 则初始化时会增加控制显示/隐藏的按钮  
-* **multi** - 类型:Boolean  
+* **multi** - Boolean  
 表格是否单选/多选  
 若设置该字段值为true/false, 则表格初始化时, 每行数据前增加多选/单选框  
 若不设置该字段, 则表格初始化时, 没有数据选择功能
-* **cache** - 类型:Boolean, 默认值:true  
+* **realSort** - Boolean, 默认值:false  
+设置是否启用真排序(后台排序)
+* **draggable** - Boolean, 默认值:false  
+设置表格数据列是否可拖动
+* **cache** - Boolean, 默认值:true  
 是否缓存表格对象
-* **pagination** - 类型:Boolean, 默认值:true  
+* **pagination** - Boolean, 默认值:true  
 设置表格是否分页
-* **toolbar** - 类型:Array(obj)  
+* **toolbar** - Array  
 配置表格工具栏, 对象数组, 属性如下
     * id - 按钮ID
     * name - 按钮名称
     * icon - 按钮图标
     * callback - 按钮触发点击事件时的回调函数
-* **layout** - 类型:Array(obj)  
+* **layout** - Array  
 配置表格数据列, 对象数组, 属性如下  
     * name - 列标题
     * field - 字段名
@@ -71,13 +75,13 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`,`jquery`, 主要�
     * searchType - 查询数据类型, 只有设置了该属性的列字段才会参与数据查询
     * click(fn) - 列数据可点击, 回调函数
     * format(fn) - 列数据格式化函数, 传入行数据, 返回处理后的字符串
-* **data** - 类型:Array|Object  
+* **data** - Array | Object  
 配置表格数据源, 该字段有两种类型:  
     * Array - 数据对象数组, 前端数据, 假分页
     * Object - 远程数据源对象, 有type和value两个属性, type值为"URL", value值为远程地址, 真分页
-* **key** - 类型:Object  
+* **key** - Object  
 转换前后端数据字段的map对象, **该对象**的key为后端字段, value为前端字段
-* **search** - 类型:Object  
+* **search** - Object  
 初始化查询功能, 生成查询按钮(工具栏里)和查询面板  
 只有配置了该字段才会检索查询字段, 属性如下  
     * id - 查询按钮ID
@@ -85,9 +89,9 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`,`jquery`, 主要�
     * index - 查询按钮在工具栏中的位置
     * url(必填) - 查询请求地址
     * callback(fn) - 查询请求成功后的回调函数, 接收查询数据作为参数
-* **trEvent** - 类型:Array  
+* **trEvent** - Array  
 设置表格行事件, 对象数组, 对象属性如下  
     * type - 事件类型
     * callback - 事件触发时的回调函数
-* **formData** - 类型:Object (不推荐使用)  
+* **formData** - Object (不推荐使用)  
 在使用远程数据源时, 发送数据请求时, 可配置的额外字段(历史遗留接口, 兼容查询功能)
