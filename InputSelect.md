@@ -1,45 +1,22 @@
 ##功能说明
 >用于处理各种信息选择操作, 具体功能如下:
+
 * 支持单选/多选功能
 * 多选时, 支持直接在input框上删除单个选项
 * 支持已选数据初始化
 * 支持对待选信息的文本检索功能
 
-##调用示例：
-```javascript
-  require(["PDUtilDir/inputSelect"],function(input){
-       var inputObj = input({
-           id : "inputTest",
-           multi : true,
-           data : [
-               {"id":"105001","name":"北京市","checked":true},
-               {"id":"105002","name":"河北省"},
-               {"id":"105003","name":"河南省","checked":true}
-           ],
-           searchAble : true,
-           initData : [],
-           onSelect : function(dataObj){
-               console.log(dataObj);
-           }
-           callback : function(idArray,objArray){ 
-               console.log(idArray);
-               console.log(objArray); 
-           }
-       });
-  });
-```
 ##API
 ###公共函数
 **InputSelect.getInput( id )**  
-> 获取指定id的inputSelect实例
+>获取指定id的inputSelect实例
 ###对象函数
 **inputObj.refreshPanel( data )**  
-> 动态刷新inputPanel面板数据, 接收前端数据集作为参数
-**inputObj.dataInit( initData )** 动态初始化选中数据  
-> initData为数据ID数组
-
-**inputObj.getCurrentData()** 获取当前组件选中数据  
-
+>接收数据对象数组, 动态刷新Panel面板数据  
+**inputObj.dataInit( initData )** 
+>接收数据ID数组, 动态初始化选中数据  
+**inputObj.getCurrentData()**   
+>获取当前组件选中数据
 ##Config对象
 |属性名称|是否必选|说明|
 |:--------:|:--------:|:--------:|
