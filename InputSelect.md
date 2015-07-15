@@ -16,7 +16,7 @@
 >接收数据对象数组, 动态刷新Panel面板数据
 
 **inputObj.dataInit( idArray )** 
->接收数据ID数组, 动态初始化选中数据
+>接收数据ID数组, 动态设置当前选中数据
 
 **inputObj.getCurrentData()**   
 >获取当前组件选中数据
