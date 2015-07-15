@@ -9,14 +9,14 @@
 ##API
 ###公共函数
 **InputSelect.getInput( id )**  
->获取指定id的inputSelect实例
+>获取指定id的inputSelect实例  
 ###对象函数
 **inputObj.refreshPanel( data )**  
 >接收数据对象数组, 动态刷新Panel面板数据  
 **inputObj.dataInit( initData )** 
 >接收数据ID数组, 动态初始化选中数据  
 **inputObj.getCurrentData()**   
->获取当前组件选中数据
+>获取当前组件选中数据  
 ##Config对象
 |属性名称|是否必选|说明|
 |:--------:|:--------:|:--------:|
