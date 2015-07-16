@@ -52,5 +52,5 @@
     * type - 数据类型
 * **callback** - Function, 参数:( data, dataMap )  
 数据选择完成后, 处理返回数据的函数;  
-不设置simpleReturnData或其值为false时, 接收以数据类型为属性的映射对象, 属性值为当前类型选中数据;  
+不设置simpleReturnData或其值为false时, 接收以数据类型为属性的对象, 属性值为当前类型选中数据;  
 simpleReturnData为true时, 接收**简单数据数组**和**数据映射对象**
