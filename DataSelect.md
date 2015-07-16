@@ -13,52 +13,41 @@
 
 **DataSelect.getData( id [, type, dataId ])**  
 获取指定id的选中数据, 参数具体含义:
-* id - 组件页面元素锚点ID, 具有唯一标识
+* id - 组件锚点ID
 * type - 指定数据类型
 * dataId - 指定数据ID
 
 ##参数列表
-|参数名称|类型|默认值|详细描述|
-|:-----:|:-----:|:------:|:------:|
-|id|String|必填|用于缓存数据的id,通常为当前触发元素id|
-|tagData|Array|必填|用于选择的数据类型|
-|multi|Boolean|false|单选or多选|
-|title|String|"数据选择"|弹出框title,说明当前插件功能|
-|height|String|"320px"|弹出框自身高度|
-|width|String|"800px"|弹出框body宽度|
-|hideTag|Boolean|false|只有一个标签(类别)时是否隐藏标签|
-|realTimeData|Boolean|false|加载左侧树时,是否强制刷新数据|
-|dataRefill|Boolean|false|数据初始化时,是否回填上次选中数据|
-|simpleReturnData|Boolean|false|替换默认数据映射集对象,返回简单数据数组和数据映射集对象|
-|callback|Function|undefined|处理选中数据的回调函数,接受返回数据作为参数|
-**参数使用**
-```javascript
-DataSelect({
-    id : id, 
-    multi : false, 
-    title : "数据选择",
-    height : "320px",
-    width : "800px",
-    tagData : ["user","role"], //参考可选数据类型
-    hideTag : false,
-    realTimeData : false,
-    dataRefill : true,
-    simpleData : false,
-    callback : function(data){} //若simpleData为true,则接受两个参数
-});
-```
-**可选数据类型**
-> user,role,group,post,dept
-
-##API
-以DataSelect接受模块返回对象
-
-**DataSelect( config )**
-调用数据选择插件,初始化配置
-> config参数详细说明请参照上方[参数列表](#参数列表)
-
-**DataSelect.getData( dataId [, type, id ])**
-根据指定条件获取选中数据
-> `DataSelect.getData( dataId )` 获取id为dataId的实例的所有选中数据
-> `DataSelect.getData( dataId, type )` 获取id为dataId的实例的type类型的选中数据
-> `DataSelect.getData( dataId, type, id )` 获取id为dataId的实例的type类型数据中指定id的一条数据
+* **id(必填)** - String  
+页面锚点id, 组件唯一标识
+* **multi** - Boolean, 默认值:false  
+设置单选/多选
+* **title** - String, 默认值:"数据选择"  
+设置标题内容
+* **height** - String, 默认值:"320px"  
+设置弹出框高度
+* **width** - String, 默认值:"800px"  
+设置弹出框宽度
+* **tagData** - Array, 默认值:["user"]  
+设置数据类型, 类型名称数组
+* **hideTag** - Boolean, 默认值:false  
+是否隐藏标签页, 当只显示一种类型数据时有效
+* **realTimeData** - Boolean, 默认值:false  
+每次加载左侧层级树时, 是否强制刷新数据/有缓存则使用缓存
+* **dataRefill** - Boolean, 默认值:false  
+是否显示上次选中数据
+* **dataFilter** - Object  
+控制左侧层级树的范围和指定数据的显示/隐藏(默认显示);  
+需设置realTimeData为true, 需对每种类型数据分别配置, 具体参数如下:  
+    * type - 数据类型
+        * root - String, 根节点id/范围
+        * hide - Array, 隐藏节点id数组
+        * show - Array, 显示节点id数组
+* **simpleReturnData** - Boolean, 默认值:false  
+是否返回简单数据数组和数据映射集对象(数据id与数据对象的映射集);  
+简单数据数组属性如下:  
+    * id - 数据ID
+    * code - 数据代码
+    * name - 数据显示文本
+    * type - 数据类型
+* **callback** - Function  
