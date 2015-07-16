@@ -8,7 +8,7 @@
 
 ##API
 ###公共函数
-**DataSelect(config)**  
+**DataSelect( config )**  
 组件内部为单例实现, 该函数作用为覆盖配置并显示数据选择窗口
 
 **DataSelect.getData( id [, type, dataId ])**  
@@ -50,4 +50,7 @@
     * code - 数据代码
     * name - 数据显示文本
     * type - 数据类型
-* **callback** - Function  
+* **callback** - Function, 参数:( data, dataMap )  
+数据选择完成后, 处理返回数据的函数;  
+不设置simpleReturnData或其值为false时, 接收以数据类型为属性的映射对象, 属性值为当前类型选中数据;  
+simpleReturnData为true时, 接收**简单数据数组**和**数据映射对象**
