@@ -12,6 +12,7 @@
 组件内部为单例实现, 该函数作用为覆盖配置并显示数据选择窗口  
 **DataSelect.getData( id [, type, dataId ])**  
 获取指定id的选中数据, 参数具体含义:
+
     * id - 组件页面元素锚点ID, 具有唯一标识
     * type - 指定数据类型
     * dataId - 指定数据ID
