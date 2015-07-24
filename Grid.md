@@ -88,6 +88,10 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`,`jquery`, 主要�
     * name - 查询按钮名称
     * index - 查询按钮在工具栏中的位置
     * url(必填) - 查询请求地址
+    * items - 查询字段配置, 其属性如下
+        * name - 字段名称
+        * field - 字段键值
+        * type - 查询类型
     * callback(fn) - 查询请求成功后的回调函数, 接收查询数据作为参数
 * **trEvent** - Array  
 设置表格行事件, 对象数组, 对象属性如下  
