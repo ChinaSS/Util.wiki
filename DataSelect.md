@@ -36,6 +36,8 @@
 每次加载左侧层级树时, 是否强制刷新数据/有缓存则使用缓存
 * **dataRefill** - Boolean, 默认值:false  
 是否显示上次选中数据
+* **initData** - Array  
+初始化时所需显示数据的id数组
 * **dataFilter** - Object  
 控制左侧层级树的范围和指定数据的显示/隐藏(默认显示);  
 需设置realTimeData为true, 需对每种类型数据分别配置, 具体参数如下:  
