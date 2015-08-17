@@ -85,6 +85,6 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`,`jquery`, 主要�
     * type - 事件类型
     * callback - 事件触发时的回调函数
 * **onSelectAll** - Function, 参数:(status)  
-在多选状态下, 点击全选checkbox时, 触发的回调函数, 参数为该节点选中状态
+在多选状态下, 点击全选checkbox时, 触发的回调函数, 参数为该checkbox的选中状态
 * **formData** - Object (不推荐使用)  
 在使用远程数据源时, 发送数据请求时, 可配置的额外字段(历史遗留接口, 兼容查询功能)
