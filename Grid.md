@@ -80,21 +80,11 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`,`jquery`, 主要�
     * Object - 远程数据源对象, 有type和value两个属性, type值为"URL", value值为远程地址, 真分页
 * **key** - Object  
 转换前后端数据字段的map对象, **该对象**的key为后端字段, value为前端字段
-* **search** - Object  
-初始化查询功能, 生成查询按钮(工具栏里)和查询面板  
-只有配置了该字段才会检索查询字段, 属性如下  
-    * id - 查询按钮ID
-    * name - 查询按钮名称
-    * index - 查询按钮在工具栏中的位置
-    * url(必填) - 查询请求地址
-    * items - 查询字段配置, 其属性如下
-        * name - 字段名称
-        * field - 字段键值
-        * type - 查询类型
-    * callback(fn) - 查询请求成功后的回调函数, 接收查询数据作为参数
 * **trEvent** - Array  
 设置表格行事件, 对象数组, 对象属性如下  
     * type - 事件类型
     * callback - 事件触发时的回调函数
+* **onSelectAll** - Function  
+在多选状态下, 点击全选checkbox时, 触发的回调函数
 * **formData** - Object (不推荐使用)  
 在使用远程数据源时, 发送数据请求时, 可配置的额外字段(历史遗留接口, 兼容查询功能)
