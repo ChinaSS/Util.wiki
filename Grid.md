@@ -1,4 +1,4 @@
-##功能说明  
+## 功能说明  
 Grid为数据列表组件，遵循AMD标准，依赖`boostrap`,`jquery`, 主要功能如下:
 
 1. 自定义工具栏
@@ -10,7 +10,7 @@ Grid为数据列表组件，遵循AMD标准，依赖`boostrap`,`jquery`, 主要�
 7. 表格行事件绑定
 
 
-##用法
+## 用法
 ```javascript
 require(["PDUtilDir/grid"], function(Grid){
   Grid(config);
@@ -20,7 +20,7 @@ require(["PDUtilDir/grid"], function(Grid){
 >所有带下划线的属性或方法建议都不要使用
 >详细请见Demo样例
 
-##表格config对象
+## 表格config对象
 
 |名称| 类型| 默认值|说明|
 |:---:|:---:|:---:|:---|
@@ -38,7 +38,7 @@ require(["PDUtilDir/grid"], function(Grid){
 | trEvent | object | null | 设置表格行事件，详见后续说明 |
 | queryParam | object | null | json键值对，表格查询时需要传递到后端的查询参数 |
 
-####toolbar
+#### toolbar
 >数组，数组项为json对象
 
 |名称| 类型| 默认值|说明|
@@ -48,7 +48,7 @@ require(["PDUtilDir/grid"], function(Grid){
 | icon  | string | 无 | 可选，按钮图标，从图标库中选择即可 |
 | callback | function | 无 | 必选，点击按钮后的回调函数 |
 
-####layout
+#### layout
 >数组，数组项为json对象
 
 |名称| 类型| 默认值|说明|
@@ -61,11 +61,11 @@ require(["PDUtilDir/grid"], function(Grid){
 | click | function | 无 | 可选，列数据可点击，点击后的回调函数 |
 | format| function | 无 | 可选，列数据格式化函数, 传入行数据, 返回处理后的字符串 |
 
-####data
+#### data
 >1. 为数组时，数组元素为json对象，加载静态数据
 >2. 为对象时，其格式为:`data:{type:"URL",value:"url"}`,加载动态数据
 
-####trEvent
+#### trEvent
 >数组，设置行事件
 
 |名称| 类型| 默认值|说明|
@@ -73,11 +73,11 @@ require(["PDUtilDir/grid"], function(Grid){
 | type  | string | 无 | 必选，标准事件类型 |
 | callback  | function | 无 | 必选，触发事件的回调函数 |
 
-####queryParam
+#### queryParam
 >Json对象，表格查询时，可以设置该属性的值，自动会发送到后端，可从iReq中获取Key
 
 
-##方法
+## 方法
 >通过实例化的Grid对象调用，即:`grid.getSelectedRow()`
 
 |名称|参数|返回值|说明|
@@ -93,7 +93,7 @@ require(["PDUtilDir/grid"], function(Grid){
 | refresh         | 无 | 无 |刷新表格当前页的数据 |
 | reload          | config对象 | 无 |重新加载表格，如果config对象中有id属性不生效 |
 
-##事件
+## 事件
 >在config对象中配置
 
 |名称|参数|说明|
