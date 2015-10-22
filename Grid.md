@@ -88,6 +88,7 @@ require(["PDUtilDir/grid"], function(Grid){
 | getChanges      | type | array |type参数表明修改的类型，可选值：inserted，deleted，updated,没有传递type参数时，返回所有被修改的行.|
 | getSelectedRow  | 无 | array |获取当前Grid所有选中数据 |
 | getSelectedRowIndex  | 无 | array |获取当前Grid所有选中数据的index |
+| getCurPageData| 无 | array |得到当前页的数据 |
 | clearSelectedRow| 无 | 无 |清空选中的行 |
 | refresh         | 无 | 无 |刷新表格当前页的数据 |
 | reload          | config对象 | 无 |重新加载表格，如果config对象中有id属性不生效 |
@@ -99,3 +100,6 @@ require(["PDUtilDir/grid"], function(Grid){
 |:---:|:---:|:---|
 |onSelectAll     | boolean,全选/全不选 | 点击全选和选不选复选框时调用 |
 |onSeletedChanged| rows，当前选中的数据 | 选中数据变更时自动调用|
+|onBeforeRenderRow| row,行数据 | this为grid对象，可对row做处理再return row，若增加row["_checked"]=true，则选中单选或多选框 |
+|onAfterRenderRow| rows，行数据 | this为$tr对象|
+|onAfterRenderTableBody| 无 | this为grid对象，只要重新渲染表格内容就会触发（翻页、切换每页显示条数、点击列排序）|
