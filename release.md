@@ -1,17 +1,46 @@
-版本说明
+版本说明  
 ==========================
-## 0.9.5
-Released：
+## 0.9.6
+Released：2015.11.9
 
 **Important:**
+
+- POM文件中去掉了默认对fileupload的依赖
+- 分别修改war包、jar包的artifactId为sword-room-war、sword-room-jar
+
+**Fixed Issues:**
+
+- 修复组织机构API中getRoleMembersByUuid返回数据类型不对的问题
+- 修复侧边栏打开后首页垂直方向滚动条消失bug
+- 修复字典保存时后台报错的bug
+- 字典管理前台Service和后台API说明相关资源更新
+- 基于framework提供的SwordExtraConfigUtils类，可支持properties文件的预加载，相关配置在sword.xml中追加
+- 修复Grid组建updateRow方法控制台报错的bug
+
+**Other Changes:**
+
+- sword-web升级到1.1.0
+- 开发样例中菜单清理【删除开发样例中的ntkoOffice、DOM元素托、uploadAndGrid、搜索面板;调整网页播放器菜单到第三方组件下，调整treeDialog到组件组合下】
+
+
+## 0.9.5
+Released：2015.10.28
+
+**Important:**
+
 - 字典管理追加新的service，并在后台提供统一的静态API，以便业务使用，对应的字典表增加了新字段。
-- 侧边栏新添sid、body、urlCache、size属性
-- 侧边栏删除close、allowClick属性
-- 侧边栏新添setBody、open、destroy方法
+- 侧边栏相关:
+  - 新添sid、body、urlCache、size属性
+  - 删除close、allowClick属性
+  - 新添setBody、open、destroy方法
 
 **New Features:**
-- Grid组件新增getCurPageData方法
+
+- Grid组件新增getCurPageData方法，新增onBeforeRenderRow、onAfterRenderRow、onAfterRenderTableBody事件，详细使用见API文档
+- tool.js中新增uuid方法，获取32位uuid
 - 新增配置工作时间模块，并提供工具类获取两个时间点之间的工作时间
+- 新增登录日志模块（当前登录用户的登录日志历史信息、所有用户的登录成功日志信息、所有用户的登录失败日志信息）
+- 新增单附件与多附件上传控件，后端自带断点续传，开发人员只需关心附件的ID即可（之前沈峤做的附件上传只支持后端断点上传文件，前端部分无法使用）
 
 
 **Fixed Issues:**
@@ -22,7 +51,7 @@ Released：
 - 解决SQLServer中open为关键字部门树无法显示的问题
 - 解决了侧边栏组件内容中包含tab页时，tab页签切换不生效bug
 
-**Other Changes:**
+**Other Changes:**  
 
 - sword-web升级到1.0.4
 
@@ -55,7 +84,7 @@ Released：2015.9.22
 - 修改了Scheduler组件所需的数据表，以及监控采集设置中的采集和告警所需数据表
 - 修复了QC中新提出的问题
 
-**Other Changes:**
+**Other Changes:**  
 
 - 字典管理前端UI调整
 - grid组件把所有私有方法封装了起来，另外所有下划线开头的属性和方法都不建议使用
@@ -93,7 +122,7 @@ Released：2015/8/31
 - 修复QC 299号之前问题
 - 解决达梦等国产数据库SQL兼容问题(comment列名称为关键字问题、别名不能加引号问题)
 
-**Other Changes:**
+**Other Changes:**  
 
 - swordframework升级到1.1.15
 
@@ -112,7 +141,7 @@ Released：2015/8/10
 
 - 修复QC 260号之前问题
 
-**Other Changes:**
+**Other Changes:**  
 
 - swordframework升级到1.1.14
 - 部门表中去除管理人员名称和管理人员编号字段，去除部门领导与部门领导编号字段，增加部门领导UUID字段，执行0.9.2.sql文件即可
@@ -121,7 +150,7 @@ Released：2015/8/10
 
 
 ## 0.9.1
-- 1.swordframework升级到1.1.12
+- 1.swordframework升级到1.1.12  
 - 2.QC 225号之前问题处理
 - 3.组织机构增加人员删除与部门删除功能
 - 4.权限管理改名为资源管理;资源管理添加查找搜索功能。
@@ -144,31 +173,31 @@ b) key 更改为 field, 表示字段名
 
 ## 0.9.0
 - 1.swordframework升级到1.1.11										UPDATE
-- 2.首页改版，界面风格统一											UPDATE
+- 2.首页改版，界面风格统一											UPDATE  
 - 3.QC 150号之前问题处理
-- 4.升级fileupload到v0.10.0，改变调用方式，并修改sample中代码
-- 5.组织机构-人员表增加"直属领导"字段，增加组织日志表				NEW
-- 6.扩展ztree，增加toolbar、scroll配置段，具体参见ztree的example页面		NEW
-- 7.侧边栏组件升级，增加afterLoad事件回调、afterClose事件回调、内部增加destroy方法
-- 8.Dialog组件升级，增加url属性支持加载远程dom模板、afterLoad事件回调、afterClose事件回调、defaultClose属性（是否默认显示“关闭”按钮）
-- 9.组织机构增加org_log表，org_user表中增加direct_leader字段
-- 10.新加welcome页面
-- 11.功能资源表添加red_order字段
+- 4.升级fileupload到v0.10.0，改变调用方式，并修改sample中代码  
+- 5.组织机构-人员表增加"直属领导"字段，增加组织日志表				NEW  
+- 6.扩展ztree，增加toolbar、scroll配置段，具体参见ztree的example页面		NEW  
+- 7.侧边栏组件升级，增加afterLoad事件回调、afterClose事件回调、内部增加destroy方法  
+- 8.Dialog组件升级，增加url属性支持加载远程dom模板、afterLoad事件回调、afterClose事件回调、defaultClose属性（是否默认显示“关闭”按钮）  
+- 9.组织机构增加org_log表，org_user表中增加direct_leader字段  
+- 10.新加welcome页面  
+- 11.功能资源表添加red_order字段  
 
 
 ## 0.8.3
-1.修改$.ajax全局事件，延迟显示加载进度
-2.侧边栏组件优化
-4.组织机构的所有导入增加编号重复验证								NEW
-5.组织机构增加导入的日子查看模块									NEW
-6.修改$.ajax全局事件，延迟显示加载进度
-7.侧边栏组件优化
+1.修改$.ajax全局事件，延迟显示加载进度  
+2.侧边栏组件优化  
+4.组织机构的所有导入增加编号重复验证								NEW  
+5.组织机构增加导入的日子查看模块									NEW  
+6.修改$.ajax全局事件，延迟显示加载进度  
+7.侧边栏组件优化  
 
 
-## 0.8.2
-1.首页退出功能  													NEW
+## 0.8.2  
+1.首页退出功能  													NEW  
 2.swordframework升级到1.1.10										UPDATE
-3.组织机构中所有表格的排序由当页排序调整为所有						NEW
+3.组织机构中所有表格的排序由当页排序调整为所有						NEW  
 4.2015-6-8之前QC问题处理											BUG
 5.登录页面样式更新												BUG
 6.页面定制功能开发，目前只包含系统名称一项							NEW
@@ -178,9 +207,9 @@ b) key 更改为 field, 表示字段名
 10.修改字典管理后台查询逻辑										UPDATE
 
 
-## 0.8.1
-1.路由配置放入菜单中
-2.ztree样式修改
-3.前端组件API统一
-4.sword-framework由1.1.8升级到1.1.9
-5.权限配置部分提供选择后端service
+## 0.8.1  
+1.路由配置放入菜单中  
+2.ztree样式修改  
+3.前端组件API统一  
+4.sword-framework由1.1.8升级到1.1.9  
+5.权限配置部分提供选择后端service  
