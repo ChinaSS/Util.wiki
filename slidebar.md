@@ -21,7 +21,8 @@ require(["PDUtilDir/slidebar"], function(Slidebar){
 |urlCache|boolean|true|是否缓存远程url对应的模板|
 |width|float||侧边栏宽度[不支持页面自适应]|
 |size|string||侧边栏宽度[可选值有"lg"和"sm"][支持页面自适应]|
-|cache|boolean|false|是否缓存组件。缓存后sid做为缓存key，再次初始化时通过sid查找相应缓存的组件|，
+|close|boolean|true|点击遮蔽层时是否关闭侧边栏|
+|cache|boolean|false|是否缓存组件。缓存后sid做为缓存key，再次初始化时通过sid查找相应缓存的组件|
 |afterLoad|function|null|侧边栏内容设置/加载完成回调|
 |afterOpen|function|null|侧边栏打开完成回调|
 |afterClose|function|null|侧边栏关闭完成回调|

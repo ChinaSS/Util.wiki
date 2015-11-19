@@ -42,7 +42,8 @@
 |dialogSize | 可选 |`modal-lg`或`modal-sm`|
 |body       | 可选 |dialog中间部分内容|
 |buttons    | 可选 |操作按钮数组，见`buttons`|
-|callback   | 可选 | dialog生成后的回调函数,回传当前dialog对象作为参数 |
+|afterLoad   | 可选 | 模板初始化完成回调方法 |
+|callback   | 可选 | 已经过时，不建议使用，请选择afterLoad方法 |
 
 ###buttons数组
 |  属性名称  |  是否必选  |             说明             |
