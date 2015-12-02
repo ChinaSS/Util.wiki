@@ -10,10 +10,10 @@ require(['PDUtilDir/fileupload/singleFileUpload'],function(SFU){
     var settings = {
         placeAt:"imageUpload",
         data:"fe2499ad9be69f048c16da19108e2ec4",
-        onDeleteSavedFile:function(file){
+        onUploadSuccess:function(file){
 
         },
-        onUploadSuccess:function(file){
+        onDeleteSavedFile:function(file){
 
         }
     };
@@ -68,10 +68,10 @@ require(['PDUtilDir/fileupload/multiFileUpload'],function(MFU){
     var settings = {
         placeAt:"attachContent",
         data:["5a50d697c0af806aa01e06120d04f977","6c01e4492f264befab4c0532811f8dff"],
-        onDeleteSavedFile:function(file){
+        onUploadSuccess:function(file){
 
         },
-        onUploadSuccess:function(file){
+        onDeleteSavedFile:function(file){
 
         }
     };
