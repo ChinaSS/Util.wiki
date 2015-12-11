@@ -19,19 +19,16 @@ javascript
 ```javascript
 require(["Crop"], function(Crop){
     //初始化Crop
-    var crop = Crop.init({
-        //选择器
-        id : "#cropper",
-        //图片裁剪的宽、高比例，默认16 / 9
-        ratio : 16 / 9,
+    var crop = Crop({
+        //Crop的初始化选择器
+        ratio : 4 / 3,
         //图片提交上传地址
-        url : "http://localhost:8080/Crop/file",
+        url : "http://localhost:8080/test",
         //图片上传时额外参数
         formData : {
-            "name" : "elva",
-            "age" : "18"
+            "aaa" : "aaa",
+            "bbb" : "bbb"
         },
-        //图片上传成功时
         success : function(file, response) {
             alert("裁剪成功！");
         },
@@ -39,12 +36,6 @@ require(["Crop"], function(Crop){
             alert("裁剪失败！");
         }
     });
-
-    //按钮提交
-    var oBtn = document.getElementById("submit");
-    oBtn.onclick = function() {
-        crop.submit();
-    }
 })
 ```
 servlet核心代码，详情参看[FileServlet.java](source/FileServlet.java)
@@ -81,8 +72,8 @@ public void doPost(HttpServletRequest request, HttpServletResponse response)
 ##Config对象
 |  属性  | 是否可选 |               说明                  |参数|
 |:-----:|  :---:  |:-----------------------------------:|:----:|
-|id     | 必选 |组件存放的容器选择器||
 |url   | 必选 |图片上传地址 |  |
+|src|可选|图片的src||
 |ratio| 可选 |图片裁剪的宽、高比例，默认16/9||
 |formData|可选| 图片上传时额外参数 ||
 |success   | 可选 |图片上传成功后回调|file, response|
@@ -92,4 +83,5 @@ public void doPost(HttpServletRequest request, HttpServletResponse response)
 
 |  名称  |               说明                  |参数
 | :-----:|:-----------------------------------:| :---: |
-|submit |提交   |无
+|close |关闭   |无
+|setFormData |设置formData   |data
