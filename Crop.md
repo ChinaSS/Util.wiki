@@ -74,6 +74,7 @@ public void doPost(HttpServletRequest request, HttpServletResponse response)
 |:-----:|  :---:  |:-----------------------------------:|:----:|
 |url   | 必选 |图片上传地址 |  |
 |src|可选|图片的src||
+|accept|可选|图片允许的后缀||
 |ratio| 可选 |图片裁剪的宽、高比例，默认16/9||
 |formData|可选| 图片上传时额外参数 ||
 |success   | 可选 |图片上传成功后回调|file, response|
