@@ -15,10 +15,10 @@
 **inputObj.refreshPanel( objArray )**  
 >接收数据对象数组, 动态刷新Panel面板数据
 
-**inputObj.dataInit( idArray )** 
+**inputObj.dataInit( idArray )**
 >接收数据ID数组, 动态设置当前选中数据
 
-**inputObj.getCurrentData()**   
+**inputObj.getCurrentData()**
 >获取当前组件选中数据
 
 ##参数列表
@@ -37,6 +37,7 @@
     * rootId - 数据根节点ID (simpleData为true时生效, 默认为root)
     * name - 数据显示文本
     * data - 数据子节点对象数组 (simpleData未设置或值为false时生效, 表示树形数据结构的层级关系)
+    * children - 数据子节点对象数组（不再建议使用data属性）
 * **data** - String|Array  
 设置组件数据源, 有两种类型:  
     * String : 远程数据源地址(URL)
@@ -45,3 +46,5 @@
 设置初始化时选中数据的id数组
 * **callback** - Function, 参数:(idArray,objArray)  
 选中数据改变时, 执行的回调函数, 接收参数为选中数据的**ID数组**和**数据对象数组**
+* **onlyLeaf** - Boolean, 默认值:false[目前仅multi=false时有效]
+是否只能选择叶子节点（根据treeNode里面的isParent属性判定是不是叶子节点）
