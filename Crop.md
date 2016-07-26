@@ -38,33 +38,7 @@ require(["Crop"], function(Crop){
     });
 })
 ```
-servlet核心代码，详情参看[FileServlet.java](source/FileServlet.java)
-```java
-public void doPost(HttpServletRequest request, HttpServletResponse response)
-			throws ServletException, IOException {
-		//设置post方式提交编码
-		request.setCharacterEncoding("utf-8");
-		//获取文件信息、初始化paramMap
-		FileItem fileItem = getFileInfo(request);
-		//是否需要手动裁剪
-		boolean needHand = Boolean.parseBoolean(paramMap.get("needHand"));
-		if (needHand) { //手动裁剪
-			System.out.println("------------- 手动裁剪 -----------------");
-			int x = Float.valueOf(paramMap.get("x")).intValue();
-			int y = Float.valueOf(paramMap.get("y")).intValue();
-			int width = Float.valueOf(paramMap.get("width")).intValue();
-			int height = Float.valueOf(paramMap.get("height")).intValue();
-
-			CropInfo cropInfo = new CropInfo(x, y, width, height);
-			String filePath = "d:\\" + fileItem.getName();
-			cut(fileItem.getInputStream(), cropInfo, filePath);
-		} else { //直接将前台裁剪好的图片保存
-			System.out.println("------------- 自动保存 -----------------");
-			String filePath = "d:\\" + fileItem.getName();
-			write(fileItem.getInputStream(), filePath);
-		}
-	}
-```
+后台裁剪核心代码，详情参看[CropController.java](source/CropController.java)
 
 # API说明
 >通过`Crop.init(config)`即可初始化并得到Crop对象
@@ -86,3 +60,14 @@ public void doPost(HttpServletRequest request, HttpServletResponse response)
 | :-----:|:-----------------------------------:| :---: |
 |close |关闭   |无
 |setFormData |设置formData   |data
+
+##裁剪属性
+|  名称  |               说明                  |
+| :-----:|:-----------------------------------:|
+|x |水平方向距离左侧的距离  |
+|y |垂直方向距离顶部的距离  |
+|width |裁剪区域的宽度  |
+|height |裁剪区域的高度  |
+|rotate |图片旋转的角度  |
+|scaleX |水平方向缩放比例  |
+|scaleY |垂直方向绽放比例  |
