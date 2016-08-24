@@ -45,6 +45,7 @@
 |afterLoad   | 可选 | 模板初始化完成回调方法 |
 |callback   | 可选 | 已经过时，不建议使用，请选择afterLoad方法 |
 |afterClose   | 可选 | 窗口关闭完成回调 |
+|beforeClose   | 可选 | 窗口关闭前回调 |
 
 ###buttons数组
 |  属性名称  |  是否必选  |             说明             |
