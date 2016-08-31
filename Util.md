@@ -15,11 +15,13 @@
 ``` javascript
   require(["PDUtilDir/util"],function(util){
       util.confirm("确认提交?",function(){
-        //点击确定调用
+        // 点击“是”调用
 
-      },function(){
-        //点击取消调用
+      }, function(){
+        // 点击“否”调用
 
+      }, function(){
+        // 点击“关闭”调用
       });
   });
 ```

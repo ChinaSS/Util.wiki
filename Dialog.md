@@ -48,6 +48,8 @@
 |beforeOpen   | 可选 | 窗口打开前回调 |
 |afterClose   | 可选 | 窗口关闭完成回调 |
 |beforeClose   | 可选 | 窗口关闭前回调 |
+|onDestroy   | 可选 | 窗口销毁前回调 |
+
 
 ###buttons数组
 |  属性名称  |  是否必选  |             说明             |
