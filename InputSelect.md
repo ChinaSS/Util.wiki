@@ -49,3 +49,7 @@
 选中数据改变时, 执行的回调函数, 接收参数为选中数据的**ID数组**和**数据对象数组**
 * **onlyLeaf** - Boolean, 默认值:false[目前仅multi=false时有效]
 是否只能选择叶子节点（根据treeNode里面的isParent属性判定是不是叶子节点）
+* **position** - String，默认值：bottom[可选值有top]
+下拉框的弹出方向，默认bottom，top表示向上弹出，注：设置为top时需要指定panelHeight属性
+* **panelHeight** - String|int [在position=top时必填]
+下拉框的高度

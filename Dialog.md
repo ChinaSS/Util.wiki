@@ -33,6 +33,7 @@
 |  属性名称  |  是否必选  |             说明             |
 | :--------:| :---: |:-----------------------------------:|
 |id         | 必选 |模态框id，同一页面不可重复|
+|url         | 可选 |远程模板地址|
 |cache      | 可选 |是否缓存，默认false|
 |title      | 必选 |dialog标题|
 |width      | 可选 |自定义宽度|
@@ -42,6 +43,7 @@
 |dialogSize | 可选 |`modal-lg`或`modal-sm`|
 |body       | 可选 |dialog中间部分内容|
 |buttons    | 可选 |操作按钮数组，见`buttons`|
+|enforceFocus    | 可选 |是否关闭bootstrap的dialog组件的foucs配置，默认true开启|
 |afterLoad   | 可选 | 模板初始化完成回调方法 |
 |callback   | 可选 | 已经过时，不建议使用，请选择afterLoad方法 |
 |afterOpen   | 可选 | 窗口打开完成回调 |
@@ -49,6 +51,7 @@
 |afterClose   | 可选 | 窗口关闭完成回调 |
 |beforeClose   | 可选 | 窗口关闭前回调 |
 |onDestroy   | 可选 | 窗口销毁前回调 |
+
 
 
 ###buttons数组
